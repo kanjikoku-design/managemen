@@ -1010,12 +1010,11 @@
       </div>
     </div>
   </footer>
-
-  <!-- ======================================================================
+<!-- ======================================================================
        10. MODAL LOGIN BERBASIS PERAN (APPS SCRIPT & VERCEL)
        ====================================================================== -->
   <div id="login-modal" class="hidden fixed inset-0 z-50 bg-arba-950/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden animate-fadeIn">
+    <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
       <!-- Header Modal -->
       <div class="bg-arba-900 px-6 py-5 text-white flex items-center justify-between">
         <div class="flex items-center gap-3">
@@ -1100,7 +1099,7 @@
   </div>
 
   <!-- ======================================================================
-       11. MODAL PENDAFTARAN SANTRI BARU (TERHUBUNG KE WHATSAPP SEKRETARIAT)
+       11. MODAL PENDAFTARAN SANTRI BARU (WHATSAPP SEKRETARIAT)
        ====================================================================== -->
   <div id="daftar-modal" class="hidden fixed inset-0 z-50 bg-arba-950/75 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
@@ -1145,7 +1144,7 @@
           <input type="text" id="daftar-alamat" required placeholder="Kelurahan / Kecamatan..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
         </div>
 
-        <button type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-md transition flex items-center justify-center gap-2 pt-3">
+        <button type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-md transition flex items-center justify-center gap-2">
           <i class="fa-brands fa-whatsapp text-base"></i>
           <span>Kirim Pendaftaran via WhatsApp</span>
         </button>
@@ -1154,10 +1153,10 @@
   </div>
 
   <!-- ======================================================================
-       12. JAVASCRIPT UTAMA (HERO SLIDER, MEDIA SHEETS, & AUTENTIKASI GANDA)
+       12. JAVASCRIPT LENGKAP (HERO SLIDER, MEDIA SHEETS, MOCKUP, & LOGIN)
        ====================================================================== -->
   <script>
-    // URL Web App Google Apps Script (Digunakan otomatis saat diakses dari Vercel / domain luar)
+    // Ganti dengan URL /exec hasil Deploy Web App (Who has access: Anyone)
     const SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwSr3c1A9B4PP7KxWSle_D_qL_NZdkSxm_PWOB8CG4YG53a5IpUdZlFtpDvy-cPjmArNA/exec";
     const WA_SEKRETARIAT = "6281220004488";
 
@@ -1231,19 +1230,16 @@
       }, 6500);
     }
 
-    // Muat foto kustom dari tab 'Pengaturan_Homepage' Google Sheets
     function applyHomepageMedia(res) {
       if (!res || !res.success || !res.media) return;
       const media = res.media;
 
-      // Perbarui daftar slide hero jika ada foto hero_1..hero_4 di Sheets
       HERO_SLIDES.forEach(slide => {
         if (media[slide.key]) {
           slide.img = media[slide.key];
         }
       });
 
-      // Terapkan ke seluruh elemen <img> yang memiliki atribut data-media-key
       document.querySelectorAll("[data-media-key]").forEach(el => {
         const key = el.getAttribute("data-media-key");
         if (key && media[key]) {
@@ -1258,14 +1254,17 @@
           .withSuccessHandler(applyHomepageMedia)
           .getHomepageMedia();
       } else {
-        fetch(SCRIPT_WEBAPP_URL + "?action=getHomepageMedia")
+        fetch(SCRIPT_WEBAPP_URL + "?action=getHomepageMedia", {
+          method: "GET",
+          redirect: "follow",
+          cache: "no-store"
+        })
           .then(r => r.json())
           .then(applyHomepageMedia)
           .catch(() => {});
       }
     }
 
-    // Navigasi Mobile & Interaksi UI
     function toggleMobileMenu() {
       const menu = document.getElementById("mobile-menu");
       if (menu) menu.classList.toggle("hidden");
@@ -1276,17 +1275,18 @@
       const iBody = document.getElementById("mockup-body-infaq");
       const mBtn = document.getElementById("mockup-tab-mutabaah");
       const iBtn = document.getElementById("mockup-tab-infaq");
+      if (!mBody || !iBody || !mBtn || !iBtn) return;
 
       if (tab === "mutabaah") {
         mBody.classList.remove("hidden");
         iBody.classList.add("hidden");
-        mBtn.className = "py-1.5 rounded-lg bg-white text-arba-900 shadow-sm transition";
-        iBtn.className = "py-1.5 rounded-lg text-slate-300 hover:text-white transition";
+        mBtn.className = "py-1.5 rounded-lg bg-white text-[#3a0d1e] shadow-sm transition";
+        iBtn.className = "py-1.5 rounded-lg text-rose-100/80 hover:text-white transition";
       } else {
         mBody.classList.add("hidden");
         iBody.classList.remove("hidden");
-        iBtn.className = "py-1.5 rounded-lg bg-white text-arba-900 shadow-sm transition";
-        mBtn.className = "py-1.5 rounded-lg text-slate-300 hover:text-white transition";
+        iBtn.className = "py-1.5 rounded-lg bg-white text-[#3a0d1e] shadow-sm transition";
+        mBtn.className = "py-1.5 rounded-lg text-rose-100/80 hover:text-white transition";
       }
     }
 
@@ -1312,7 +1312,6 @@
       }
     }
 
-    // Modal Pendaftaran Santri
     function openDaftarModal(defaultProgram) {
       const modal = document.getElementById("daftar-modal");
       const progSelect = document.getElementById("daftar-program");
@@ -1349,7 +1348,6 @@
       closeDaftarModal();
     }
 
-    // Modal Login & Autentikasi Sinkron dengan Code.gs
     function openLoginModal(defaultRole) {
       const modal = document.getElementById("login-modal");
       const roleSelect = document.getElementById("login-role");
@@ -1422,7 +1420,7 @@
         }
       }, 12000);
 
-      // JALUR 1: Berjalan langsung di dalam Google Apps Script Web App
+      // JALUR 1: Berjalan langsung di Google Apps Script Web App
       if (typeof google !== "undefined" && google.script && google.script.run) {
         google.script.run
           .withSuccessHandler(res => {
@@ -1479,7 +1477,7 @@
           let res;
           try {
             res = JSON.parse(rawText);
-          } catch (e) {
+          } catch (parseErr) {
             throw new Error("Respon server bukan JSON. Pastikan akses Web App disetel ke Anyone.");
           }
 
@@ -1498,8 +1496,8 @@
           resetLoginButton();
           showLoginAlert("Gagal terhubung ke database: " + (err.message || err));
         });
-        
-    // Inisialisasi saat halaman selesai dimuat
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
       startHeroAutoSlide();
       initHomepageMedia();
