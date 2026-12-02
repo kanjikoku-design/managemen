@@ -1462,7 +1462,7 @@
     }
 
     function isValidWebAppUrl(url) {
-      return url.startsWith("https://managemen-xi.vercel.app/") && url.endsWith("/exec");
+      return url.startsWith("https://script.google.com/macros/s/") && url.endsWith("/exec");
     }
 
     function handleLoginSubmit(e) {
@@ -1541,7 +1541,7 @@
       if (!isValidWebAppUrl(webAppUrl)) {
         clearTimeout(loginTimeout);
         resetLoginButton();
-        showLoginAlert("Konfigurasi SCRIPT_WEBAPP_URL di index.html belum diisi URL /exec Google Apps Script yang valid.");
+        showLoginAlert("https://managemen-xi.vercel.app/");
         return;
       }
 
