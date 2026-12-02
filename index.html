@@ -1151,7 +1151,7 @@
                         showLoginAlert("Gagal terhubung ke server database: " + (err.message || err));
                     });
             } else {
-              // JALUR 2: Berjalan dari Vercel / Domain Eksternal (fetch + fallback JSONP anti-CORS)
+               // JALUR 2: Berjalan dari Vercel / Domain Eksternal (fetch + fallback JSONP anti-CORS)
       const apiUrl =
         SCRIPT_WEBAPP_URL +
         "?action=login" +
@@ -1201,6 +1201,7 @@
           // Jika fetch() diblokir CORS/redirect oleh browser, otomatis pindah ke jalur JSONP
           jalankanFallbackJsonp();
         });
+            }
         }
 
         // ====================================================================
