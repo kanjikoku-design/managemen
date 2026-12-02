@@ -1,1459 +1,1157 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rumah Tahfidz Al Arba — Mewujudkan Generasi Qur'ani yang Berakhlak</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumah Tahfidz Al Arba - Lembaga Pendidikan Al-Qur'an</title>
 
-  <!-- Google Fonts: Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS v3 CDN, FontAwesome & Google Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Font Awesome 6 -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <!-- Tailwind CSS v3 -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-          },
-          colors: {
-            arba: {
-              50: '#f3f7fa',
-              100: '#e5eef5',
-              200: '#cde0ee',
-              300: '#a8c9e2',
-              400: '#76acd3',
-              500: '#4e8fc0',
-              600: '#3973a2',
-              700: '#2f5c83',
-              800: '#294d6d',
-              900: '#1e304b',
-              950: '#131f32',
+    <!-- Konfigurasi Tema Warna Logo Al Arba (Dust Blue & Deep Navy) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        arba: {
+                            50: '#f4f7fb',
+                            100: '#e5ecf5',
+                            200: '#cddceb',
+                            300: '#a3bed8',
+                            400: '#7c9cc0',
+                            500: '#6b93c4',
+                            600: '#5278a9',
+                            700: '#41618c',
+                            800: '#2d4669',
+                            900: '#1e304b'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
             }
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      color: #1e293b;
-      background-color: #ffffff;
-    }
-    .hero-overlay {
-      background: linear-gradient(95deg, rgba(19, 31, 50, 0.92) 0%, rgba(30, 48, 75, 0.78) 52%, rgba(30, 48, 75, 0.42) 100%);
-    }
-    .card-program-overlay {
-      background: linear-gradient(180deg, rgba(19, 31, 50, 0.08) 0%, rgba(19, 31, 50, 0.55) 55%, rgba(19, 31, 50, 0.94) 100%);
-    }
-  </style>
+        };
+    </script>
 </head>
-<body class="antialiased selection:bg-arba-400 selection:text-white">
+<body class="bg-[#f4f7fb] text-slate-800 font-sans antialiased selection:bg-arba-400 selection:text-white">
 
-  <!-- ======================================================================
-       1. TOP BAR & HEADER NAVIGASI
-       ====================================================================== -->
-  <div class="bg-arba-950 text-slate-300 text-[11px] border-b border-white/10 hidden md:block">
-    <div class="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between">
-      <div class="flex items-center gap-6">
-        <span class="flex items-center gap-1.5">
-          <i class="fa-solid fa-location-dot text-arba-400"></i>
-          Dago, Kecamatan Coblong, Kota Bandung, Jawa Barat
-        </span>
-        <span class="flex items-center gap-1.5">
-          <i class="fa-solid fa-envelope text-arba-400"></i>
-          sekretariat@rumahtahfidzalarba.id
-        </span>
-      </div>
-      <div class="flex items-center gap-4 font-semibold text-arba-200">
-        <span>"Khairunnas Anfa'uhum Linnas"</span>
-      </div>
-    </div>
-  </div>
-
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-slate-200/80 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
-      <!-- Brand / Logo -->
-      <a href="#beranda" class="flex items-center gap-3.5 group">
-        <div class="w-11 h-11 rounded-xl bg-arba-900 overflow-hidden flex items-center justify-center shadow-sm border border-arba-800 shrink-0">
-          <img
-            data-media-key="logo_lembaga"
-            src="https://via.placeholder.com/120/1e304b/ffffff?text=Al+Arba"
-            alt="Logo Rumah Tahfidz Al Arba"
-            class="w-full h-full object-cover"
-          >
-        </div>
-        <div>
-          <span class="block text-base sm:text-lg font-extrabold text-arba-900 tracking-tight leading-none group-hover:text-arba-600 transition">
-            Rumah Tahfidz Al Arba
-          </span>
-          <span class="block text-[11px] font-semibold text-slate-500 mt-1 tracking-wide">
-            Lembaga Pembinaan Al-Qur'an & Adab
-          </span>
-        </div>
-      </a>
-
-      <!-- Navigasi Desktop -->
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
-        <a href="#beranda" class="hover:text-arba-700 transition">Beranda</a>
-        <a href="#tentang" class="hover:text-arba-700 transition">Tentang</a>
-        <a href="#program" class="hover:text-arba-700 transition">Program</a>
-        <a href="#kegiatan" class="hover:text-arba-700 transition">Kegiatan</a>
-        <a href="#informasi" class="hover:text-arba-700 transition">Informasi</a>
-        <a href="#kontak" class="hover:text-arba-700 transition">Kontak</a>
-      </nav>
-
-      <!-- Tombol Aksi Desktop -->
-      <div class="hidden sm:flex items-center gap-2.5">
-        <button
-          type="button"
-          onclick="openLoginModal('Wali/Santri')"
-          class="px-4 py-2.5 rounded-xl text-xs font-extrabold text-arba-900 bg-arba-50 hover:bg-arba-100 border border-arba-200 transition flex items-center gap-2"
-        >
-          <i class="fa-solid fa-right-to-bracket text-arba-600"></i>
-          <span>Masuk Portal</span>
-        </button>
-        <button
-          type="button"
-          onclick="openDaftarModal()"
-          class="px-4 py-2.5 rounded-xl text-xs font-extrabold text-white bg-arba-900 hover:bg-arba-800 shadow-sm transition flex items-center gap-2"
-        >
-          <span>Daftar Santri</span>
-          <i class="fa-solid fa-arrow-right text-[11px]"></i>
-        </button>
-      </div>
-
-      <!-- Tombol Menu Mobile -->
-      <button
-        type="button"
-        onclick="toggleMobileMenu()"
-        aria-label="Buka Menu"
-        class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50"
-      >
-        <i class="fa-solid fa-bars text-base"></i>
-      </button>
-    </div>
-
-    <!-- Drawer Navigasi Mobile -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-6 py-5 space-y-3 shadow-lg">
-      <div class="grid grid-cols-2 gap-2 text-sm font-semibold text-slate-700 pb-3 border-b border-slate-100">
-        <a href="#beranda" onclick="toggleMobileMenu()" class="py-1.5 hover:text-arba-600">Beranda</a>
-        <a href="#tentang" onclick="toggleMobileMenu()" class="py-1.5 hover:text-arba-600">Tentang Kami</a>
-        <a href="#program" onclick="toggleMobileMenu()" class="py-1.5 hover:text-arba-600">Program</a>
-        <a href="#kegiatan" onclick="toggleMobileMenu()" class="py-1.5 hover:text-arba-600">Kegiatan</a>
-        <a href="#informasi" onclick="toggleMobileMenu()" class="py-1.5 hover:text-arba-600">FAQ & Info</a>
-        <a href="#kontak" onclick="toggleMobileMenu()" class="py-1.5 hover:text-arba-600">Kontak</a>
-      </div>
-      <div class="grid grid-cols-2 gap-2.5 pt-1">
-        <button
-          type="button"
-          onclick="toggleMobileMenu(); openLoginModal('Wali/Santri');"
-          class="w-full py-2.5 rounded-xl text-xs font-extrabold text-arba-900 bg-arba-50 border border-arba-200"
-        >
-          Masuk Portal
-        </button>
-        <button
-          type="button"
-          onclick="toggleMobileMenu(); openDaftarModal();"
-          class="w-full py-2.5 rounded-xl text-xs font-extrabold text-white bg-arba-900"
-        >
-          Daftar Santri
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- ======================================================================
-       2. HERO BANNER (4-SLIDE INTERAKTIF)
-       ====================================================================== -->
-  <section id="beranda" class="relative min-h-[540px] lg:min-h-[610px] flex items-center overflow-hidden bg-arba-950">
-    <img
-      id="hero-slide-img"
-      data-media-key="hero_1"
-      src="https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=1600&q=80"
-      alt="Kegiatan Belajar Al-Qur'an Santri Rumah Tahfidz Al Arba"
-      class="absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500"
-    >
-    <div class="absolute inset-0 hero-overlay"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-20 w-full">
-      <div class="max-w-2xl space-y-6">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 text-arba-200 text-xs font-bold tracking-wide">
-          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-          <span id="hero-slide-badge">Penerimaan Santri Baru & Pembinaan Halaqah</span>
-        </div>
-
-        <h1 id="hero-slide-title" class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-white leading-[1.15] tracking-tight">
-          Mewujudkan Generasi Qur'ani yang Berakhlak Mulia
-        </h1>
-
-        <p id="hero-slide-desc" class="text-sm sm:text-base text-slate-200 leading-relaxed max-w-xl">
-          Pendampingan tahsin, tahfizh Al-Qur'an bersanad, dan penanaman adab Islami secara bertahap dengan laporan perkembangan harian yang terhubung langsung ke orang tua.
-        </p>
-
-        <div class="flex flex-wrap items-center gap-3.5 pt-2">
-          <button
-            type="button"
-            onclick="openDaftarModal()"
-            class="px-6 py-3.5 rounded-xl bg-arba-400 hover:bg-arba-500 text-arba-950 font-extrabold text-sm shadow-lg transition flex items-center gap-2.5"
-          >
-            <span>Daftar Santri Sekarang</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </button>
-
-          <button
-            type="button"
-            onclick="openLoginModal('Wali/Santri')"
-            class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/25 text-white font-bold text-sm transition flex items-center gap-2.5"
-          >
-            <i class="fa-solid fa-shield-halved text-arba-300"></i>
-            <span>Masuk Portal Sistem</span>
-          </button>
-        </div>
-
-        <!-- Ringkasan Statistik Singkat -->
-        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg">
-          <div>
-            <p class="text-2xl font-extrabold text-white">60+</p>
-            <p class="text-[11px] font-semibold text-slate-300 mt-0.5">Santri Aktif Dibina</p>
-          </div>
-          <div>
-            <p class="text-2xl font-extrabold text-white">1 Juz</p>
-            <p class="text-[11px] font-semibold text-slate-300 mt-0.5">Program Ujian Tasmi'</p>
-          </div>
-          <div>
-            <p class="text-2xl font-extrabold text-white">100%</p>
-            <p class="text-[11px] font-semibold text-slate-300 mt-0.5">Mutaba'ah Terpantau</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Kontrol Indikator Slide Pojok Kanan Bawah -->
-    <div class="absolute bottom-6 right-6 z-20 flex items-center gap-2 bg-arba-950/60 backdrop-blur-sm px-3.5 py-2 rounded-full border border-white/15">
-      <button type="button" onclick="setHeroSlide(0)" id="hero-dot-0" aria-label="Slide 1" class="w-6 h-2 rounded-full bg-arba-400 transition-all"></button>
-      <button type="button" onclick="setHeroSlide(1)" id="hero-dot-1" aria-label="Slide 2" class="w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all"></button>
-      <button type="button" onclick="setHeroSlide(2)" id="hero-dot-2" aria-label="Slide 3" class="w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all"></button>
-      <button type="button" onclick="setHeroSlide(3)" id="hero-dot-3" aria-label="Slide 4" class="w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all"></button>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       3. TENTANG KAMI: VISI, MISI & NILAI DASAR
-       ====================================================================== -->
-  <section id="tentang" class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-16">
-      <!-- Baris Visi & Misi -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-        <!-- Kolom Kiri: Visi & Foto -->
-        <div class="lg:col-span-5 space-y-6">
-          <div class="space-y-3">
-            <span class="text-xs font-extrabold uppercase tracking-widest text-arba-600">Tentang Lembaga</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-arba-900 leading-snug">
-              Membina Hafalan dengan Keteladanan Adab & Kedisiplinan
-            </h2>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Rumah Tahfidz Al Arba hadir sebagai wadah pendidikan Al-Qur'an berbasis masyarakat yang menekankan ketepatan makhraj, kelancaran hafalan, dan pembiasaan akhlakul karimah dalam keseharian santri.
-            </p>
-          </div>
-
-          <div class="p-6 rounded-2xl bg-arba-50 border border-arba-100 space-y-2">
-            <p class="text-xs font-extrabold uppercase tracking-wider text-arba-700">Visi Rumah Tahfidz Al Arba</p>
-            <p class="text-sm sm:text-base font-bold text-arba-900 leading-relaxed">
-              "Menjadi lembaga pembinaan Al-Qur'an yang melahirkan generasi penghafal Al-Qur'an yang mutqin bacaannya, lurus akidahnya, dan santun akhlaknya."
-            </p>
-          </div>
-
-          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm aspect-[16/10] bg-slate-100">
-            <img
-              data-media-key="visi_halaqah"
-              src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=1000&q=80"
-              alt="Halaqah Pembinaan Santri Al Arba"
-              class="w-full h-full object-cover"
-            >
-          </div>
-        </div>
-
-        <!-- Kolom Kanan: 6 Misi Bernomor -->
-        <div class="lg:col-span-7 bg-slate-50/80 border border-slate-200/80 rounded-3xl p-6 sm:p-8 space-y-6">
-          <div>
-            <span class="text-xs font-extrabold uppercase tracking-widest text-arba-600">Misi Pembinaan</span>
-            <h3 class="text-xl font-extrabold text-arba-900 mt-1">Langkah Terstruktur Menuju Generasi Qur'ani</h3>
-          </div>
-
-          <div class="divide-y divide-slate-200/80">
-            <div class="py-4 first:pt-0 flex items-start gap-4">
-              <span class="w-8 h-8 rounded-lg bg-arba-900 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">01</span>
-              <p class="text-sm text-slate-700 leading-relaxed">Menyelenggarakan pembelajaran baca tulis Al-Qur'an dan tahsin bersanad sesuai kaidah tajwid secara bertahap sejak usia dini.</p>
-            </div>
-            <div class="py-4 flex items-start gap-4">
-              <span class="w-8 h-8 rounded-lg bg-arba-900 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">02</span>
-              <p class="text-sm text-slate-700 leading-relaxed">Membimbing setoran hafalan baru (ziyadah) dan pengulangan hafalan (muraja'ah) dengan target terukur yang disesuaikan kemampuan tiap santri.</p>
-            </div>
-            <div class="py-4 flex items-start gap-4">
-              <span class="w-8 h-8 rounded-lg bg-arba-900 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">03</span>
-              <p class="text-sm text-slate-700 leading-relaxed">Menanamkan adab penuntut ilmu, adab terhadap orang tua, guru, dan sesama teman melalui pembiasaan harian di halaqah.</p>
-            </div>
-            <div class="py-4 flex items-start gap-4">
-              <span class="w-8 h-8 rounded-lg bg-arba-900 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">04</span>
-              <p class="text-sm text-slate-700 leading-relaxed">Membekali santri dengan hafalan doa harian, dzikir, serta dasar-dasar akidah dan fikih ibadah praktis.</p>
-            </div>
-            <div class="py-4 flex items-start gap-4">
-              <span class="w-8 h-8 rounded-lg bg-arba-900 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">05</span>
-              <p class="text-sm text-slate-700 leading-relaxed">Membangun sinergi komunikasi yang transparan antara pengajar dan wali santri melalui sistem informasi mutaba'ah digital.</p>
-            </div>
-            <div class="py-4 last:pb-0 flex items-start gap-4">
-              <span class="w-8 h-8 rounded-lg bg-arba-900 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">06</span>
-              <p class="text-sm text-slate-700 leading-relaxed">Mengadakan evaluasi berkala dan ujian tasmi' sebagai bentuk penjagaan kualitas hafalan santri.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Nilai Dasar Lembaga -->
-      <div class="pt-8 border-t border-slate-200">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-          <div>
-            <span class="text-xs font-extrabold uppercase tracking-widest text-arba-600">Karakter Utama</span>
-            <h3 class="text-2xl font-extrabold text-arba-900 mt-1">Nilai Dasar Rumah Tahfidz Al Arba</h3>
-          </div>
-          <p class="text-xs text-slate-500 max-w-md">Empat pilar utama yang menjadi landasan setiap proses belajar mengajar di lingkungan Ma'had.</p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div class="p-6 rounded-2xl border border-slate-200/90 bg-white hover:border-arba-300 transition space-y-3">
-            <span class="text-xs font-extrabold text-arba-500 tracking-wider">01</span>
-            <h4 class="text-base font-extrabold text-arba-900">Ikhlas</h4>
-            <p class="text-xs text-slate-600 leading-relaxed">Meluruskan niat mengharap ridha Allah Ta'ala dalam setiap huruf yang dibaca, diajarkan, dan diamalkan.</p>
-          </div>
-          <div class="p-6 rounded-2xl border border-slate-200/90 bg-white hover:border-arba-300 transition space-y-3">
-            <span class="text-xs font-extrabold text-arba-500 tracking-wider">02</span>
-            <h4 class="text-base font-extrabold text-arba-900">Qur'ani</h4>
-            <p class="text-xs text-slate-600 leading-relaxed">Menjadikan Al-Qur'an sebagai sahabat harian, pedoman berpikir, serta standar ketepatan bacaan.</p>
-          </div>
-          <div class="p-6 rounded-2xl border border-slate-200/90 bg-white hover:border-arba-300 transition space-y-3">
-            <span class="text-xs font-extrabold text-arba-500 tracking-wider">03</span>
-            <h4 class="text-base font-extrabold text-arba-900">Berakidah Lurus</h4>
-            <p class="text-xs text-slate-600 leading-relaxed">Menanamkan tauhid yang kokoh sejak dini sesuai pemahaman Ahlus Sunnah wal Jama'ah.</p>
-          </div>
-          <div class="p-6 rounded-2xl border border-slate-200/90 bg-white hover:border-arba-300 transition space-y-3">
-            <span class="text-xs font-extrabold text-arba-500 tracking-wider">04</span>
-            <h4 class="text-base font-extrabold text-arba-900">Berakhlak Mulia</h4>
-            <p class="text-xs text-slate-600 leading-relaxed">Mewujudkan hafalan Al-Qur'an dalam bentuk bakti kepada orang tua, kejujuran, dan kepedulian sosial.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       4. PROGRAM UNGGULAN (4 KARTU BERJENJANG)
-       ====================================================================== -->
-  <section id="program" class="py-20 bg-arba-900 text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-12">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-        <div class="space-y-2 max-w-2xl">
-          <span class="text-xs font-extrabold uppercase tracking-widest text-arba-300">Kurikulum & Pembinaan</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Program Unggulan Rumah Tahfidz Al Arba</h2>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            Pembelajaran disusun berjenjang sesuai tingkat kemampuan santri agar bacaan tetap fasih sekaligus menjaga kekuatan hafalan.
-          </p>
-        </div>
-        <button
-          type="button"
-          onclick="openDaftarModal()"
-          class="self-start md:self-auto px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-extrabold text-white transition flex items-center gap-2"
-        >
-          <span>Konsultasi Penempatan Kelas</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </button>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <!-- Kartu Program 1 -->
-        <div class="group relative rounded-2xl overflow-hidden h-[360px] border border-white/10 bg-arba-950">
-          <img
-            data-media-key="prog_tahsin"
-            src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=800&q=80"
-            alt="Program Iqro & Tahsin Tajwid"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-          >
-          <div class="absolute inset-0 card-program-overlay"></div>
-          <div class="absolute inset-0 p-6 flex flex-col justify-end space-y-2.5">
-            <span class="text-[11px] font-extrabold uppercase tracking-wider text-arba-300">Jenjang Dasar</span>
-            <h3 class="text-lg font-extrabold text-white">Iqro & Tahsin Tajwid</h3>
-            <p class="text-xs text-slate-200 leading-relaxed">
-              Perbaikan makharijul huruf, sifat huruf, dan kelancaran membaca Al-Qur'an secara tartil.
-            </p>
-            <div class="pt-2">
-              <button type="button" onclick="openDaftarModal('Iqro & Tahsin Tajwid')" class="inline-flex items-center gap-2 text-xs font-extrabold text-arba-300 group-hover:text-white transition">
-                <span>Pelajari Jenjang</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Kartu Program 2 -->
-        <div class="group relative rounded-2xl overflow-hidden h-[360px] border border-white/10 bg-arba-950">
-          <img
-            data-media-key="prog_tahfizh"
-            src="https://images.unsplash.com/photo-1584286595398-a59f21d313f5?auto=format&fit=crop&w=800&q=80"
-            alt="Program Tahfizh Al-Qur'an"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-          >
-          <div class="absolute inset-0 card-program-overlay"></div>
-          <div class="absolute inset-0 p-6 flex flex-col justify-end space-y-2.5">
-            <span class="text-[11px] font-extrabold uppercase tracking-wider text-arba-300">Jenjang Lanjutan</span>
-            <h3 class="text-lg font-extrabold text-white">Tahfizh Al-Qur'an</h3>
-            <p class="text-xs text-slate-200 leading-relaxed">
-              Setoran ziyadah harian, muraja'ah terstruktur, serta persiapan ujian tasmi' 1 juz sekali duduk.
-            </p>
-            <div class="pt-2">
-              <button type="button" onclick="openDaftarModal('Tahfizh Al-Qur\'an')" class="inline-flex items-center gap-2 text-xs font-extrabold text-arba-300 group-hover:text-white transition">
-                <span>Pelajari Jenjang</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Kartu Program 3 -->
-        <div class="group relative rounded-2xl overflow-hidden h-[360px] border border-white/10 bg-arba-950">
-          <img
-            data-media-key="prog_adab"
-            src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80"
-            alt="Program Adab, Doa & Tauhid"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-          >
-          <div class="absolute inset-0 card-program-overlay"></div>
-          <div class="absolute inset-0 p-6 flex flex-col justify-end space-y-2.5">
-            <span class="text-[11px] font-extrabold uppercase tracking-wider text-arba-300">Pembinaan Karakter</span>
-            <h3 class="text-lg font-extrabold text-white">Adab, Doa & Tauhid</h3>
-            <p class="text-xs text-slate-200 leading-relaxed">
-              Hafalan doa harian, penanaman akidah dasar, serta praktik adab Islami di rumah dan sekolah.
-            </p>
-            <div class="pt-2">
-              <button type="button" onclick="openDaftarModal('Adab, Doa & Tauhid')" class="inline-flex items-center gap-2 text-xs font-extrabold text-arba-300 group-hover:text-white transition">
-                <span>Pelajari Jenjang</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Kartu Program 4 -->
-        <div class="group relative rounded-2xl overflow-hidden h-[360px] border border-white/10 bg-arba-950">
-          <img
-            data-media-key="prog_wali"
-            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80"
-            alt="Program Sinergi Wali Santri"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-          >
-          <div class="absolute inset-0 card-program-overlay"></div>
-          <div class="absolute inset-0 p-6 flex flex-col justify-end space-y-2.5">
-            <span class="text-[11px] font-extrabold uppercase tracking-wider text-arba-300">Kemitraan Keluarga</span>
-            <h3 class="text-lg font-extrabold text-white">Sinergi Wali Santri</h3>
-            <p class="text-xs text-slate-200 leading-relaxed">
-              Pemantauan capaian hafalan, kehadiran, dan rapor semester secara transparan lewat portal online.
-            </p>
-            <div class="pt-2">
-              <button type="button" onclick="openLoginModal('Wali/Santri')" class="inline-flex items-center gap-2 text-xs font-extrabold text-arba-300 group-hover:text-white transition">
-                <span>Buka Portal Wali</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-<!-- ======================================================================
-       5. PRATINJAU PORTAL WALI SANTRI (IPHONE PRO MAX BURGUNDY)
-       ====================================================================== -->
-  <section class="py-20 bg-arba-50/70 border-y border-slate-200/80 overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        <!-- Keterangan Fitur Portal -->
-        <div class="lg:col-span-6 space-y-6">
-          <div class="space-y-3">
-            <span class="text-xs font-extrabold uppercase tracking-widest text-arba-600">Transparansi Digital</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-arba-900 leading-snug">
-              Pantau Perkembangan Hafalan & Kehadiran Ananda dari Rumah
-            </h2>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Setiap setoran ayat, catatan kelancaran dari pengajar, kehadiran halaqah, hingga status infaq bulanan tercatat rapi dan dapat diakses kapan saja oleh Wali Santri.
-            </p>
-          </div>
-
-          <div class="space-y-4">
-            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
-              <div class="w-10 h-10 rounded-xl bg-arba-100 text-arba-700 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-book-quran"></i>
-              </div>
-              <div>
-                <h3 class="text-sm font-extrabold text-arba-900">Buku Mutaba'ah Digital Harian</h3>
-                <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Riwayat surah/ayat yang disetorkan beserta predikat kelancaran (Mumtaz, Jayyid Jiddan, Jayyid) dan catatan pengajar.</p>
-              </div>
-            </div>
-
-            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
-              <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-calendar-check"></i>
-              </div>
-              <div>
-                <h3 class="text-sm font-extrabold text-arba-900">Rekap Kehadiran & Rapor Semester</h3>
-                <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Laporan presensi halaqah secara langsung dan akses lembar rapor evaluasi 26 indikator tiap akhir semester.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="pt-1">
-            <button
-              type="button"
-              onclick="openLoginModal('Wali/Santri')"
-              class="px-6 py-3.5 rounded-xl bg-arba-900 hover:bg-arba-800 text-white text-xs font-extrabold shadow-sm transition inline-flex items-center gap-2.5"
-            >
-              <i class="fa-solid fa-user-check text-arba-300"></i>
-              <span>Masuk ke Portal Wali Santri</span>
-              <i class="fa-solid fa-arrow-right"></i>
-            </button>
-          </div>
-        </div>
-
-        <!-- Mockup iPhone Pro Max Burgundy Titanium -->
-        <div class="lg:col-span-6 flex justify-center">
-          <div class="relative mx-auto w-full max-w-[355px] select-none">
-            <!-- Efek Cahaya Latar Belakang -->
-            <div class="absolute -inset-4 rounded-[3.5rem] bg-gradient-to-tr from-[#6d1936]/20 via-arba-400/15 to-amber-500/10 blur-2xl pointer-events-none"></div>
-
-            <!-- Tombol Fisik Sisi Kiri (Action & Volume Burgundy Titanium) -->
-            <div class="absolute -left-[3px] top-24 w-[3px] h-7 rounded-l-sm bg-gradient-to-b from-[#8b2649] via-[#59132b] to-[#3d0b1c] shadow-sm"></div>
-            <div class="absolute -left-[3px] top-36 w-[3px] h-12 rounded-l-sm bg-gradient-to-b from-[#8b2649] via-[#59132b] to-[#3d0b1c] shadow-sm"></div>
-            <div class="absolute -left-[3px] top-52 w-[3px] h-12 rounded-l-sm bg-gradient-to-b from-[#8b2649] via-[#59132b] to-[#3d0b1c] shadow-sm"></div>
-
-            <!-- Tombol Fisik Sisi Kanan (Power / Side Button) -->
-            <div class="absolute -right-[3px] top-40 w-[3px] h-16 rounded-r-sm bg-gradient-to-b from-[#8b2649] via-[#59132b] to-[#3d0b1c] shadow-sm"></div>
-
-            <!-- Rangka Luar Titanium Burgundy -->
-            <div
-              class="relative rounded-[3.1rem] p-[4px] shadow-[0_28px_60px_-15px_rgba(61,11,28,0.55)]"
-              style="background: linear-gradient(145deg, #8e284b 0%, #58122a 32%, #360918 68%, #7a1f3e 100%);"
-            >
-              <!-- Bezel Kaca Hitam Tipis -->
-              <div class="rounded-[2.85rem] bg-[#0b0b0f] p-[9px] ring-1 ring-white/15">
-                <!-- Layar Utama iPhone -->
-                <div class="relative bg-slate-50 rounded-[2.35rem] overflow-hidden flex flex-col">
-
-                  <!-- Status Bar iOS & Dynamic Island -->
-                  <div class="bg-gradient-to-r from-[#2c0a17] via-[#1e293b] to-[#1e304b] text-white px-6 pt-3 pb-2 flex items-center justify-between text-[11px] font-bold">
-                    <span class="tracking-tight">09:41</span>
-
-                    <!-- Dynamic Island Pill -->
-                    <div class="w-28 h-6 bg-black rounded-full flex items-center justify-end px-2.5 ring-1 ring-white/10 shadow-inner">
-                      <span class="w-2.5 h-2.5 rounded-full bg-[#131b2e] border border-[#2d3e63] flex items-center justify-center">
-                        <span class="w-1 h-1 rounded-full bg-indigo-400/70"></span>
-                      </span>
+    <!-- ================================================================== -->
+    <!-- 1. HEADER & NAVIGASI ATAS                                          -->
+    <!-- ================================================================== -->
+    <header class="bg-white/95 backdrop-blur-sm border-b border-slate-200/80 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-4">
+                <!-- Logo & Nama Lembaga -->
+                <a href="#beranda" class="flex items-center gap-3 shrink-0 group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-arba-50 border border-arba-200/80 p-1.5 flex items-center justify-center overflow-hidden group-hover:border-arba-400 transition">
+                        <img src="logo sorotan.png" alt="Logo Rumah Tahfidz Al Arba" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://via.placeholder.com/120/1e304b/ffffff?text=Al+Arba';">
                     </div>
-
-                    <div class="flex items-center gap-1.5 text-[10px]">
-                      <i class="fa-solid fa-signal"></i>
-                      <i class="fa-solid fa-wifi"></i>
-                      <i class="fa-solid fa-battery-full text-emerald-400"></i>
+                    <div class="leading-tight">
+                        <span class="block text-sm sm:text-base font-extrabold text-arba-900 tracking-tight">Al Arba</span>
+                        <span class="block text-[11px] font-semibold text-arba-600">Rumah Tahfidz</span>
                     </div>
-                  </div>
+                </a>
 
-                  <!-- Header Aplikasi Wali Santri -->
-                  <div class="bg-gradient-to-br from-[#3a0d1e] via-[#241b35] to-arba-900 text-white px-5 pt-2.5 pb-5 space-y-3.5">
-                    <div class="flex items-center justify-between">
-                      <div class="flex items-center gap-2.5">
-                        <img
-                          data-media-key="logo_lembaga"
-                          src="https://via.placeholder.com/80/58122a/ffffff?text=Al+Arba"
-                          alt="Logo"
-                          class="w-9 h-9 rounded-xl object-cover border border-white/25 shadow-sm"
-                        >
-                        <div>
-                          <p class="text-[10px] text-rose-200/80 font-semibold">Portal Wali Santri</p>
-                          <p class="text-xs font-extrabold tracking-tight">Ahmad Fauzan • Tahfizh</p>
-                        </div>
-                      </div>
-                      <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-[10px] font-bold">
-                        Aktif
-                      </span>
-                    </div>
+                <!-- Menu Navigasi Desktop -->
+                <nav class="hidden lg:flex items-center gap-7 text-xs font-bold text-slate-600">
+                    <a href="#beranda" class="hover:text-arba-800 transition">Beranda</a>
+                    <a href="#tentang" class="hover:text-arba-800 transition">Tentang</a>
+                    <a href="#program" class="hover:text-arba-800 transition">Program</a>
+                    <a href="#kegiatan" class="hover:text-arba-800 transition">Kegiatan</a>
+                    <a href="#informasi" class="hover:text-arba-800 transition">Informasi</a>
+                    <a href="#kontak" class="hover:text-arba-800 transition">Kontak</a>
+                </nav>
 
-                    <!-- Mini Progress Juz 30 -->
-                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-3 border border-white/10 space-y-1.5">
-                      <div class="flex items-center justify-between text-[10px]">
-                        <span class="text-rose-100/90 font-semibold">Target Hafalan Juz 30</span>
-                        <span class="font-extrabold text-amber-300">85% Tercapai</span>
-                      </div>
-                      <div class="w-full h-1.5 rounded-full bg-black/30 overflow-hidden">
-                        <div class="w-[85%] h-full rounded-full bg-gradient-to-r from-rose-400 via-amber-300 to-emerald-400"></div>
-                      </div>
-                    </div>
-
-                    <!-- Tab Switcher Interaktif -->
-                    <div class="grid grid-cols-2 gap-1.5 bg-black/30 p-1 rounded-xl text-[11px] font-bold">
-                      <button
-                        type="button"
-                        id="mockup-tab-mutabaah"
-                        onclick="switchMockupTab('mutabaah')"
-                        class="py-1.5 rounded-lg bg-white text-[#3a0d1e] shadow-sm transition"
-                      >
-                        Mutaba'ah
-                      </button>
-                      <button
-                        type="button"
-                        id="mockup-tab-infaq"
-                        onclick="switchMockupTab('infaq')"
-                        class="py-1.5 rounded-lg text-rose-100/80 hover:text-white transition"
-                      >
-                        Presensi & Infaq
-                      </button>
-                    </div>
-                  </div>
-
-                  <!-- Konten Layar 1: Mutaba'ah -->
-                  <div id="mockup-body-mutabaah" class="p-4 space-y-2.5 bg-slate-50">
-                    <div class="p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm">
-                      <div class="flex items-center justify-between text-[10px] text-slate-400 font-semibold">
-                        <span>Setoran Hari Ini</span>
-                        <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-extrabold">Mumtaz</span>
-                      </div>
-                      <p class="text-sm font-extrabold text-arba-900 mt-1">QS. An-Naba' : 1 — 40</p>
-                      <p class="text-[11px] text-slate-500 mt-1 leading-relaxed">Makhraj huruf qalqalah sudah sangat tertib, siap lanjut surah An-Nazi'at.</p>
-                    </div>
-
-                    <div class="p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm">
-                      <div class="flex items-center justify-between text-[10px] text-slate-400 font-semibold">
-                        <span>Muraja'ah Pekanan</span>
-                        <span class="px-2 py-0.5 rounded-full bg-arba-50 text-arba-700 font-extrabold">Jayyid Jiddan</span>
-                      </div>
-                      <p class="text-sm font-extrabold text-arba-900 mt-1">QS. Al-Mulk : 15 — 30</p>
-                      <p class="text-[11px] text-slate-500 mt-1">Lancar tanpa pengulangan ayat.</p>
-                    </div>
-                  </div>
-
-                  <!-- Konten Layar 2: Presensi & Infaq -->
-                  <div id="mockup-body-infaq" class="hidden p-4 space-y-2.5 bg-slate-50">
-                    <div class="grid grid-cols-2 gap-2.5">
-                      <div class="p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm text-center">
-                        <p class="text-[10px] font-bold text-slate-400">Kehadiran Halaqah</p>
-                        <p class="text-xl font-extrabold text-emerald-600 mt-0.5">96%</p>
-                        <p class="text-[10px] text-slate-400 mt-0.5">23 / 24 Pertemuan</p>
-                      </div>
-                      <div class="p-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm text-center">
-                        <p class="text-[10px] font-bold text-slate-400">Infaq Bulanan</p>
-                        <span class="inline-block text-[11px] font-extrabold text-emerald-700 bg-emerald-50 border border-emerald-200 py-1 px-2.5 rounded-lg mt-1.5">
-                          LUNAS
-                        </span>
-                        <p class="text-[10px] text-slate-400 mt-1">Terverifikasi Admin</p>
-                      </div>
-                    </div>
-                    <div class="p-3 rounded-2xl bg-white border border-slate-200/90 text-[11px] text-slate-600 leading-relaxed">
-                      Seluruh rekap kehadiran dan bukti infaq tersinkron langsung dari administrasi Ma'had.
-                    </div>
-                  </div>
-
-                  <!-- iOS Home Indicator -->
-                  <div class="bg-slate-50 pt-1 pb-2.5 flex justify-center">
-                    <div class="w-28 h-1 rounded-full bg-slate-900/75"></div>
-                  </div>
+                <!-- Tombol Aksi Utama -->
+                <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+                    <button type="button" onclick="openLoginModal()" class="px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs font-bold text-arba-900 bg-white hover:bg-arba-50 border border-slate-300 transition">
+                        Masuk Portal
+                    </button>
+                    <button type="button" onclick="openDaftarModal()" class="px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs font-extrabold text-white bg-arba-800 hover:bg-arba-900 shadow-sm transition">
+                        Daftar Santri
+                    </button>
                 </div>
-              </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ======================================================================
-       6. GALERI KEGIATAN SANTRI
-       ====================================================================== -->
-  <section id="kegiatan" class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-10">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div>
-          <span class="text-xs font-extrabold uppercase tracking-widest text-arba-600">Dokumentasi Ma'had</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-arba-900 mt-1">Suasana Belajar & Kegiatan Santri</h2>
+            <!-- Bar Navigasi Ringkas Mobile / Tablet -->
+            <nav class="flex lg:hidden items-center gap-5 py-2.5 border-t border-slate-100 overflow-x-auto text-[11px] font-bold text-slate-600">
+                <a href="#beranda" class="hover:text-arba-800 whitespace-nowrap">Beranda</a>
+                <a href="#tentang" class="hover:text-arba-800 whitespace-nowrap">Tentang</a>
+                <a href="#program" class="hover:text-arba-800 whitespace-nowrap">Program</a>
+                <a href="#kegiatan" class="hover:text-arba-800 whitespace-nowrap">Kegiatan</a>
+                <a href="#informasi" class="hover:text-arba-800 whitespace-nowrap">Informasi</a>
+                <a href="#kontak" class="hover:text-arba-800 whitespace-nowrap">Kontak</a>
+            </nav>
         </div>
-        <p class="text-xs text-slate-500 max-w-md">Potret keseharian halaqah tahsin, setoran hafalan, muraja'ah bersama, dan ujian tasmi' santri Rumah Tahfidz Al Arba.</p>
-      </div>
+    </header>
 
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
-        <!-- Foto Utama Besar -->
-        <div class="md:col-span-6 rounded-2xl overflow-hidden border border-slate-200 relative group h-72 md:h-[380px] bg-slate-100">
-          <img
-            data-media-key="kegiatan_1"
-            src="https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=1000&q=80"
-            alt="Halaqah Setoran Hafalan Harian"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-          >
-          <div class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-arba-950/90 via-arba-950/40 to-transparent">
-            <span class="text-[10px] font-extrabold uppercase tracking-wider text-arba-300">Halaqah Harian</span>
-            <p class="text-sm font-extrabold text-white mt-0.5">Setoran Ziyadah & Perbaikan Makhraj Bersama Asatidzah</p>
-          </div>
-        </div>
+    <!-- ================================================================== -->
+    <!-- 2. HERO SECTION (FOTO KEGIATAN + OVERLAY TEKS & CTA)               -->
+    <!-- ================================================================== -->
+    <section id="beranda" class="relative w-full h-[460px] sm:h-[520px] lg:h-[560px] overflow-hidden bg-arba-900">
+        <img id="hero-slide-img" src="foto-hero-1.jpg" alt="Kegiatan Belajar Santri Rumah Tahfidz Al Arba" class="w-full h-full object-cover object-center transition-all duration-500" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=1600&q=80';">
 
-        <!-- 4 Foto Grid Kanan -->
-        <div class="md:col-span-6 grid grid-cols-2 gap-4">
-          <div class="rounded-2xl overflow-hidden border border-slate-200 relative group h-44 bg-slate-100">
-            <img
-              data-media-key="kegiatan_2"
-              src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=700&q=80"
-              alt="Muraja'ah Berkelompok"
-              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-            >
-            <div class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-arba-950/85 to-transparent">
-              <p class="text-xs font-bold text-white">Muraja'ah Berkelompok</p>
+        <!-- Overlay Gelap Gradasi Agar Teks Terbaca Jelas -->
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-950/55 to-slate-950/25"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
+            <div class="max-w-2xl space-y-4">
+                <p id="hero-eyebrow" class="text-xs sm:text-sm font-bold text-arba-200 tracking-wide">
+                    Lembaga Pendidikan Al-Qur'an • Rumah Tahfidz Al Arba
+                </p>
+                <h1 id="hero-title" class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-white leading-[1.12] tracking-tight">
+                    Mewujudkan Generasi Qur'ani yang Berakhlak
+                </h1>
+                <p id="hero-subtitle" class="text-xs sm:text-base text-slate-200/95 leading-relaxed max-w-xl">
+                    Pembelajaran Al-Qur'an, hafalan, adab, dan komunikasi wali dalam satu ekosistem yang rapi, terukur, dan penuh keteladanan.
+                </p>
+                <div class="pt-2 flex flex-wrap items-center gap-3">
+                    <button type="button" onclick="openDaftarModal()" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-arba-800/95 hover:bg-arba-700 text-white text-xs sm:text-sm font-extrabold border border-white/15 shadow-lg transition">
+                        <span>Daftar Santri</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                    <button type="button" onclick="openLoginModal()" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900/75 hover:bg-slate-900 text-white text-xs sm:text-sm font-bold border border-white/25 backdrop-blur-sm transition">
+                        <span>Masuk Portal</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
             </div>
-          </div>
+        </div>
 
-          <div class="rounded-2xl overflow-hidden border border-slate-200 relative group h-44 bg-slate-100">
-            <img
-              data-media-key="kegiatan_3"
-              src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=700&q=80"
-              alt="Kelas Dasar Iqro"
-              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-            >
-            <div class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-arba-950/85 to-transparent">
-              <p class="text-xs font-bold text-white">Bimbingan Iqro & Tajwid</p>
+        <!-- Indikator Slide Pojok Kanan Bawah -->
+        <div class="absolute bottom-5 right-6 z-20 flex items-center gap-2">
+            <button type="button" onclick="selectHeroSlide(0)" id="hero-dot-0" aria-label="Slide 1" class="w-6 h-2 rounded-full bg-arba-400 transition-all"></button>
+            <button type="button" onclick="selectHeroSlide(1)" id="hero-dot-1" aria-label="Slide 2" class="w-2 h-2 rounded-full bg-white/70 hover:bg-white transition-all"></button>
+            <button type="button" onclick="selectHeroSlide(2)" id="hero-dot-2" aria-label="Slide 3" class="w-2 h-2 rounded-full bg-white/70 hover:bg-white transition-all"></button>
+            <button type="button" onclick="selectHeroSlide(3)" id="hero-dot-3" aria-label="Slide 4" class="w-2 h-2 rounded-full bg-white/70 hover:bg-white transition-all"></button>
+        </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- 3. VISI & MISI LEMBAGA (2 KOLOM: VISI + FOTO | DAFTAR MISI 01-06)  -->
+    <!-- ================================================================== -->
+    <section id="tentang" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <!-- Kolom Kiri: Visi Utama + Foto -->
+            <div class="lg:col-span-5 space-y-5">
+                <div class="border-l-[3px] border-arba-400 pl-4 space-y-2">
+                    <p class="text-xs font-bold uppercase tracking-wider text-arba-600">Visi Lembaga</p>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-arba-900 leading-snug">
+                        Mewujudkan Generasi Qur'ani yang Berperangai Islami serta Menumbuhkan Kesadaran dan Kecintaan kepada Allah, Rasul-Nya, dan Agama Islam berdasarkan Rukun Iman dan Rukun Islam.
+                    </h2>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm">
+                    <img src="foto-visi-halaqah.jpg" alt="Kegiatan Halaqah & Wisuda Santri Al Arba" class="w-full h-56 sm:h-64 object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=1000&q=80';">
+                </div>
+                <p class="text-xs text-slate-500">
+                    Pembelajaran yang bertahap, penuh keteladanan, dan bertumbuh bersama keluarga.
+                </p>
             </div>
-          </div>
 
-          <div class="rounded-2xl overflow-hidden border border-slate-200 relative group h-44 bg-slate-100">
-            <img
-              data-media-key="kegiatan_4"
-              src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80"
-              alt="Kajian Adab & Doa"
-              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-            >
-            <div class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-arba-950/85 to-transparent">
-              <p class="text-xs font-bold text-white">Pembinaan Adab & Doa</p>
+            <!-- Kolom Kanan: Daftar Misi 01 - 06 -->
+            <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-sm">
+                <div class="mb-5">
+                    <p class="text-xs font-bold uppercase tracking-wider text-arba-600">Misi Pendidikan</p>
+                    <h3 class="text-lg font-extrabold text-arba-900 mt-0.5">Langkah Terstruktur Pembinaan Santri</h3>
+                </div>
+
+                <div class="divide-y divide-slate-100 text-xs sm:text-sm">
+                    <div class="py-3.5 flex items-start gap-4">
+                        <span class="font-mono font-extrabold text-arba-500 shrink-0 pt-0.5">01</span>
+                        <p class="text-slate-600 leading-relaxed">Menyelenggarakan pembelajaran Al-Qur'an dan materi keislaman secara terstruktur dan sistematis, meliputi tahsin, tajwid, tahfizh, akidah, fikih, sirah, adab, akhlak, serta pemahaman dan pengamalan nilai-nilai Islam.</p>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-4">
+                        <span class="font-mono font-extrabold text-arba-500 shrink-0 pt-0.5">02</span>
+                        <p class="text-slate-600 leading-relaxed">Membentuk karakter peserta didik yang berakidah lurus, kuat dalam ibadah, berakhlak mulia, dan menjadikan Al-Qur'an sebagai pedoman hidup.</p>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-4">
+                        <span class="font-mono font-extrabold text-arba-500 shrink-0 pt-0.5">03</span>
+                        <p class="text-slate-600 leading-relaxed">Menumbuhkan kesadaran, kecintaan, dan kedekatan peserta didik kepada Allah Subhanahu wa Ta'ala, Rasulullah Shallallahu 'Alaihi wa Sallam, Al-Qur'an, serta ajaran Islam.</p>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-4">
+                        <span class="font-mono font-extrabold text-arba-500 shrink-0 pt-0.5">04</span>
+                        <p class="text-slate-600 leading-relaxed">Membangun suasana belajar yang menyenangkan, mendidik, dan penuh keteladanan sehingga peserta didik tumbuh dengan kecintaan terhadap Al-Qur'an dan ilmu agama.</p>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-4">
+                        <span class="font-mono font-extrabold text-arba-500 shrink-0 pt-0.5">05</span>
+                        <p class="text-slate-600 leading-relaxed">Membimbing peserta didik agar menjadi pribadi yang bermanfaat bagi agama, keluarga, masyarakat, dan lingkungan sekitarnya.</p>
+                    </div>
+                    <div class="py-3.5 flex items-start gap-4">
+                        <span class="font-mono font-extrabold text-arba-500 shrink-0 pt-0.5">06</span>
+                        <p class="text-slate-600 leading-relaxed">Menguatkan peran keluarga, khususnya orang tua, sebagai mitra utama dalam mendampingi pendidikan dan pembentukan karakter anak di rumah maupun di lingkungan masyarakat.</p>
+                    </div>
+                </div>
             </div>
-          </div>
+        </div>
+    </section>
 
-          <div class="rounded-2xl overflow-hidden border border-slate-200 relative group h-44 bg-slate-100">
-            <img
-              data-media-key="kegiatan_5"
-              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=80"
-              alt="Ujian Tasmi' 1 Juz"
-              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-            >
-            <div class="absolute inset-x-0 bottom-0 p-3.5 bg-gradient-to-t from-arba-950/85 to-transparent">
-              <p class="text-xs font-bold text-white">Ujian Tasmi' & Apresiasi</p>
+    <!-- ================================================================== -->
+    <!-- 4. NILAI DASAR (GRID 2x2 BERNOMOR 01 - 04)                         -->
+    <!-- ================================================================== -->
+    <section class="bg-white border-y border-slate-200/80 py-14 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-slate-200">
+                <div>
+                    <p class="text-xs font-bold text-arba-600">Nilai Dasar</p>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-arba-900 mt-1">Nilai yang menjadi pegangan</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-500 max-w-md">
+                    Prinsip dalam penyelenggaraan pendidikan, pembinaan karakter, serta interaksi antara pengurus, pengajar, santri, dan orang tua.
+                </p>
             </div>
-          </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:gap-x-10">
+                <div class="py-7 border-b border-slate-200 flex items-start gap-4">
+                    <span class="text-xs font-mono font-extrabold text-arba-400 pt-1">01</span>
+                    <div>
+                        <h3 class="text-base font-extrabold text-arba-900">Ikhlas</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            Menjadikan setiap aktivitas belajar, mengajar, dan beramal sebagai bentuk ibadah kepada Allah Ta'ala serta mengharap ridha-Nya semata.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="py-7 border-b border-slate-200 flex items-start gap-4">
+                    <span class="text-xs font-mono font-extrabold text-arba-400 pt-1">02</span>
+                    <div>
+                        <h3 class="text-base font-extrabold text-arba-900">Qurani</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            Menjadikan Al-Qur'an sebagai pedoman dalam belajar, beribadah, berakhlak, dan menjalani kehidupan sehari-hari.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="py-7 border-b md:border-b-0 border-slate-200 flex items-start gap-4">
+                    <span class="text-xs font-mono font-extrabold text-arba-400 pt-1">03</span>
+                    <div>
+                        <h3 class="text-base font-extrabold text-arba-900">Berakidah Lurus</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            Menanamkan keimanan yang benar berdasarkan Al-Qur'an dan As-Sunnah sesuai pemahaman para sahabat Nabi Shallallahu 'Alaihi wa Sallam.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="py-7 flex items-start gap-4">
+                    <span class="text-xs font-mono font-extrabold text-arba-400 pt-1">04</span>
+                    <div>
+                        <h3 class="text-base font-extrabold text-arba-900">Berakhlak Mulia</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            Berakhlak kepada Allah dalam menjalankan segala perintah-Nya dan menjauhi larangan-Nya, kemudian akhlak kepada sesama dan lingkungan, dengan membiasakan sikap santun, hormat kepada orang tua dan guru, jujur, rendah hati, serta menjaga adab dalam setiap keadaan.
+                        </p>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ======================================================================
-       7. TESTIMONI WALI SANTRI
-       ====================================================================== -->
-  <section class="py-16 bg-slate-50 border-t border-slate-200/80">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-10">
-      <div class="text-center max-w-xl mx-auto space-y-2">
-        <span class="text-xs font-extrabold uppercase tracking-widest text-arba-600">Suara Orang Tua</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-arba-900">Kepercayaan Wali Santri</h2>
-      </div>
+    <!-- ================================================================== -->
+    <!-- 5. PROGRAM UNGGULAN (BLOK NAVY + 4 KARTU FOTO & TOMBOL PANAH)      -->
+    <!-- ================================================================== -->
+    <section id="program" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-6">
+        <div class="bg-arba-900 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                <div>
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-arba-300">Program Pembelajaran</p>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-white">Kurikulum &amp; Pembinaan Santri</h2>
+                </div>
+                <span class="text-xs text-arba-200">Tahsin • Tahfizh • Adab • Sinergi Wali</span>
+            </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm space-y-4">
-          <div class="flex items-center gap-1 text-amber-400 text-xs">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-          </div>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            "Alhamdulillah sejak belajar di Rumah Tahfidz Al Arba, bacaan tajwid anak kami jauh lebih tertib dan semangat muraja'ah di rumah meningkat."
-          </p>
-          <div class="pt-2 border-t border-slate-100">
-            <p class="text-xs font-extrabold text-arba-900">Bapak Hendra Setiawan</p>
-            <p class="text-[11px] text-slate-400">Wali Santri Kelas Tahsin</p>
-          </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Kartu 1 -->
+                <div class="group bg-white/5 hover:bg-white/10 border border-white/10 rounded-2xl p-3.5 transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-36 rounded-xl overflow-hidden mb-3.5 bg-slate-800">
+                            <img src="foto-prog-tahsin.jpg" alt="Tahsin & Tajwid" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=800&q=80';">
+                        </div>
+                        <h3 class="text-sm font-extrabold text-white">Tahsin &amp; Tajwid</h3>
+                        <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                            Memperbaiki bacaan sesuai kaidah tajwid dengan bimbingan guru berpengalaman.
+                        </p>
+                    </div>
+                    <div class="mt-4 flex justify-end">
+                        <button type="button" onclick="openDaftarModal('Tahsin & Tajwid')" aria-label="Daftar Tahsin & Tajwid" class="w-8 h-8 rounded-full border border-white/25 hover:bg-white hover:text-arba-900 flex items-center justify-center text-xs transition">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Kartu 2 -->
+                <div class="group bg-white/5 hover:bg-white/10 border border-white/10 rounded-2xl p-3.5 transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-36 rounded-xl overflow-hidden mb-3.5 bg-slate-800">
+                            <img src="foto-prog-tahfizh.jpg" alt="Tahfizh Al-Qur'an" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1584286595398-a59f21d313f5?auto=format&fit=crop&w=800&q=80';">
+                        </div>
+                        <h3 class="text-sm font-extrabold text-white">Tahfizh Al-Qur'an</h3>
+                        <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                            Program hafalan sistematis, terarah, dan terukur dengan murojaah rutin.
+                        </p>
+                    </div>
+                    <div class="mt-4 flex justify-end">
+                        <button type="button" onclick="openDaftarModal('Tahfizh Al-Qur\'an')" aria-label="Daftar Tahfizh Al-Qur'an" class="w-8 h-8 rounded-full border border-white/25 hover:bg-white hover:text-arba-900 flex items-center justify-center text-xs transition">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Kartu 3 -->
+                <div class="group bg-white/5 hover:bg-white/10 border border-white/10 rounded-2xl p-3.5 transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-36 rounded-xl overflow-hidden mb-3.5 bg-slate-800">
+                            <img src="foto-prog-adab.jpg" alt="Adab & Akhlak" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80';">
+                        </div>
+                        <h3 class="text-sm font-extrabold text-white">Adab &amp; Akhlak</h3>
+                        <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                            Pembentukan karakter Qur'ani dalam keseharian di kelas dan lingkungan.
+                        </p>
+                    </div>
+                    <div class="mt-4 flex justify-end">
+                        <button type="button" onclick="openDaftarModal('Iqro & Pembinaan Adab')" aria-label="Daftar Adab & Akhlak" class="w-8 h-8 rounded-full border border-white/25 hover:bg-white hover:text-arba-900 flex items-center justify-center text-xs transition">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Kartu 4 -->
+                <div class="group bg-white/5 hover:bg-white/10 border border-white/10 rounded-2xl p-3.5 transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-36 rounded-xl overflow-hidden mb-3.5 bg-slate-800">
+                            <img src="foto-prog-wali.jpg" alt="Sinergi Wali" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80';">
+                        </div>
+                        <h3 class="text-sm font-extrabold text-white">Sinergi Wali</h3>
+                        <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                            Komunikasi intens dan transparan antara wali dan guru untuk tumbuh bersama.
+                        </p>
+                    </div>
+                    <div class="mt-4 flex justify-end">
+                        <button type="button" onclick="openLoginModal('Wali/Santri')" aria-label="Masuk Portal Wali" class="w-8 h-8 rounded-full border border-white/25 hover:bg-white hover:text-arba-900 flex items-center justify-center text-xs transition">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div class="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm space-y-4">
-          <div class="flex items-center gap-1 text-amber-400 text-xs">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-          </div>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            "Sangat terbantu dengan adanya portal mutaba'ah online. Orang tua bisa tahu persis ayat terakhir yang disetorkan dan catatan perbaikan dari ustadzahnya."
-          </p>
-          <div class="pt-2 border-t border-slate-100">
-            <p class="text-xs font-extrabold text-arba-900">Ibu Rahmawati, S.Pd.</p>
-            <p class="text-[11px] text-slate-400">Wali Santri Kelas Tahfizh</p>
-          </div>
+    <!-- ================================================================== -->
+    <!-- 6. BANNER PORTAL WALI (MOCKUP HP PORTAL WALI SANTRI)               -->
+    <!-- ================================================================== -->
+    <section id="informasi" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="relative bg-[#d7e2f1] border border-arba-200/90 rounded-3xl px-6 py-10 sm:px-10 sm:py-12 lg:px-14 lg:py-14 overflow-hidden">
+
+            <!-- Dekorasi Lingkaran Latar -->
+            <div aria-hidden="true" class="hidden sm:block absolute top-14 left-1/2 -translate-x-10 w-24 h-24 rounded-full bg-[#dfbfb8]/80 pointer-events-none"></div>
+            <div aria-hidden="true" class="hidden sm:block absolute -bottom-8 right-10 w-36 h-36 rounded-full bg-white/85 pointer-events-none"></div>
+
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+
+                <!-- Kolom Kiri: Teks, 3 Poin Fitur & Tombol CTA -->
+                <div class="lg:col-span-6 space-y-5">
+                    <p class="text-xs sm:text-sm font-extrabold text-arba-900 tracking-wide">
+                        Portal Wali
+                    </p>
+
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-arba-900 leading-[1.15] tracking-tight">
+                        Perjalanan belajar anak selalu dekat
+                    </h2>
+
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-lg">
+                        Pantau perkembangan santri, baca catatan pengajar, dan temukan informasi pembelajaran serta administrasi langsung dari rumah.
+                    </p>
+
+                    <ul class="space-y-3 pt-1 text-xs sm:text-sm font-bold text-arba-900">
+                        <li class="flex items-center gap-3">
+                            <span class="w-7 h-7 rounded-lg bg-white/75 border border-arba-200/80 text-arba-800 flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-regular fa-calendar-check"></i>
+                            </span>
+                            <span>Kehadiran dan jadwal kelas</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-7 h-7 rounded-lg bg-white/75 border border-arba-200/80 text-arba-800 flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-book-open"></i>
+                            </span>
+                            <span>Progress serta catatan pengajar</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-7 h-7 rounded-lg bg-white/75 border border-arba-200/80 text-arba-800 flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-regular fa-bell"></i>
+                            </span>
+                            <span>Pengumuman dan informasi tagihan infaq</span>
+                        </li>
+                    </ul>
+
+                    <div class="pt-2">
+                        <button type="button" onclick="openLoginModal('Wali/Santri')" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-arba-800 hover:bg-arba-900 text-white text-xs sm:text-sm font-extrabold shadow-md transition">
+                            <span>Masuk ke Portal Wali</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Mockup Smartphone Portal Wali Santri -->
+                <div class="lg:col-span-6 flex justify-center lg:justify-end">
+                    <div class="relative transform -rotate-2 hover:rotate-0 transition duration-300">
+                        <!-- Efek Ketebalan Sisi Kanan Bodi HP -->
+                        <div class="bg-[#1b2735] rounded-[42px] pr-2 pb-1 shadow-2xl">
+                            <!-- Bezel Utama Smartphone -->
+                            <div class="w-[285px] sm:w-[305px] bg-[#243447] p-2.5 rounded-[40px] border border-slate-600/40">
+                                <!-- Layar Dalam HP -->
+                                <div class="bg-[#f8fafc] rounded-[31px] overflow-hidden flex flex-col text-slate-800 relative">
+
+                                    <!-- Notch Kamera Atas HP -->
+                                    <div class="w-28 h-4 bg-[#243447] rounded-b-2xl mx-auto"></div>
+
+                                    <!-- Konten Layar Portal Wali -->
+                                    <div class="px-4 pt-2.5 pb-3 space-y-3">
+
+                                        <!-- Header Mini di Dalam HP -->
+                                        <div class="flex items-center justify-between">
+                                            <div class="flex items-center gap-2">
+                                                <img src="logo sorotan.png" alt="Logo Al Arba" class="w-7 h-7 object-contain" onerror="this.onerror=null; this.src='https://via.placeholder.com/60/1e304b/ffffff?text=AA';">
+                                                <span class="text-[10px] font-extrabold text-arba-900 leading-tight">Rumah Tahfidz<br>Al Arba</span>
+                                            </div>
+                                            <div class="w-8 h-8 rounded-full bg-white border border-slate-200/90 flex items-center justify-center text-slate-600 text-xs shadow-sm">
+                                                <i class="fa-regular fa-bell"></i>
+                                            </div>
+                                        </div>
+
+                                        <!-- Sapaan Wali Santri -->
+                                        <div class="pt-0.5">
+                                            <p class="text-[11px] text-slate-500 font-medium">Assalamu'alaikum,</p>
+                                            <p class="text-base font-extrabold text-arba-900 leading-tight">Wali Santri</p>
+                                        </div>
+
+                                        <!-- Kartu Profil Anak (Pil Gelap) -->
+                                        <div class="bg-arba-800 text-white rounded-2xl px-3.5 py-2.5 flex items-center justify-between shadow-sm">
+                                            <div class="flex items-center gap-2.5">
+                                                <div class="w-9 h-9 rounded-full bg-white/15 border border-white/25 flex items-center justify-center text-sm shrink-0">
+                                                    <i class="fa-regular fa-user"></i>
+                                                </div>
+                                                <div>
+                                                    <p class="text-xs font-extrabold leading-tight">Ahmad Fauzan</p>
+                                                    <p class="text-[10px] text-arba-200">Kelas Tahfizh</p>
+                                                </div>
+                                            </div>
+                                            <i class="fa-solid fa-chevron-down text-[10px] text-arba-200"></i>
+                                        </div>
+
+                                        <!-- Kartu Kehadiran & Tugas Berikutnya -->
+                                        <div class="bg-white rounded-2xl p-3 border border-slate-200/80 shadow-sm space-y-2.5">
+                                            <div class="flex items-center justify-between gap-2">
+                                                <div class="flex items-center gap-2.5">
+                                                    <div class="w-8 h-8 rounded-xl bg-arba-100 text-arba-700 flex items-center justify-center text-xs shrink-0">
+                                                        <i class="fa-regular fa-calendar"></i>
+                                                    </div>
+                                                    <div>
+                                                        <p class="text-[10px] text-slate-400 font-medium">Hari ini</p>
+                                                        <p class="text-[11px] font-extrabold text-arba-900">Kelas pukul 16.00</p>
+                                                    </div>
+                                                </div>
+                                                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-100 text-emerald-700">
+                                                    Hadir
+                                                </span>
+                                            </div>
+
+                                            <div class="border-t border-slate-100 pt-2">
+                                                <p class="text-[10px] text-slate-400 font-medium">Tugas berikutnya</p>
+                                                <p class="text-[11px] font-extrabold text-arba-900 mt-0.5">Murajaah Surah Al-Mulk</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- Kartu Lingkaran Progress Pekan Ini -->
+                                        <div class="bg-white rounded-2xl p-3 border border-slate-200/80 shadow-sm flex items-center gap-3">
+                                            <div class="relative w-11 h-11 rounded-full flex items-center justify-center shrink-0" style="background: conic-gradient(#2d4669 75%, #e2e8f0 0);">
+                                                <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-[10px] font-extrabold text-arba-900">
+                                                    75%
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <p class="text-[10px] text-slate-400 font-medium">Progress pekan ini</p>
+                                                <p class="text-[11px] font-extrabold text-arba-900 mt-0.5">3 dari 4 aktivitas selesai</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Bottom Navigation Bar HP -->
+                                    <div class="bg-white border-t border-slate-200/80 px-4 py-2.5 flex items-center justify-between text-[10px] font-bold text-slate-400">
+                                        <span class="flex items-center gap-1 text-arba-900 font-extrabold">
+                                            <i class="fa-solid fa-house text-[11px]"></i>
+                                            <span>Beranda</span>
+                                        </span>
+                                        <span class="flex items-center gap-1">
+                                            <i class="fa-solid fa-book-open text-[11px]"></i>
+                                            <span>Belajar</span>
+                                        </span>
+                                        <span class="flex items-center gap-1">
+                                            <i class="fa-solid fa-chart-line text-[11px]"></i>
+                                            <span>Progress</span>
+                                        </span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
         </div>
+    </section>
 
-        <div class="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm space-y-4">
-          <div class="flex items-center gap-1 text-amber-400 text-xs">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-          </div>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            "Suasana belajarnya hangat dan penuh kekeluargaan. Tidak hanya hafalan yang dikejar, tapi adab berbicara dan doa harian juga dibiasakan setiap hari."
-          </p>
-          <div class="pt-2 border-t border-slate-100">
-            <p class="text-xs font-extrabold text-arba-900">Ibu Siti Nurhaliza</p>
-            <p class="text-[11px] text-slate-400">Wali Santri Kelas Iqro</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       8. PERTANYAAN UMUM (FAQ) & BANNER CTA PENDAFTARAN
-       ====================================================================== -->
-  <section id="informasi" class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-20">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-        <!-- Foto Kebersamaan Kiri -->
-        <div class="lg:col-span-5 space-y-4">
-          <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm aspect-[4/3] bg-slate-100">
-            <img
-              data-media-key="kebersamaan"
-              src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80"
-              alt="Kebersamaan Pengajar dan Santri Al Arba"
-              class="w-full h-full object-cover"
-            >
-          </div>
-          <div class="p-5 rounded-2xl bg-arba-50 border border-arba-100 flex items-center justify-between gap-4">
+    <!-- ================================================================== -->
+    <!-- 7. FOTO KEGIATAN / GALERI                                          -->
+    <!-- ================================================================== -->
+    <section id="kegiatan" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
             <div>
-              <p class="text-xs font-extrabold text-arba-900">Masih ada pertanyaan seputar jadwal?</p>
-              <p class="text-[11px] text-slate-600 mt-0.5">Tim sekretariat kami siap membantu melalui WhatsApp.</p>
+                <p class="text-xs font-bold text-arba-600">Dokumentasi Halaqah &amp; Syiar</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-arba-900">Foto Kegiatan</h2>
             </div>
-            <button type="button" onclick="openDaftarModal()" class="px-4 py-2 rounded-xl bg-arba-900 text-white text-xs font-bold shrink-0 hover:bg-arba-800 transition">
-              Tanya Admin
-            </button>
-          </div>
+            <p class="text-xs text-slate-500">Dokumentasi aktivitas pembelajaran &amp; kegiatan santri Al Arba</p>
         </div>
 
-        <!-- Akordeon FAQ Kanan -->
-        <div class="lg:col-span-7 space-y-4">
-          <div class="mb-6">
-            <span class="text-xs font-extrabold uppercase tracking-widest text-arba-600">Informasi Pendaftaran</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-arba-900 mt-1">Pertanyaan yang Sering Diajukan</h2>
-          </div>
-
-          <div class="border border-slate-200 rounded-2xl overflow-hidden">
-            <button type="button" onclick="toggleFaq(1)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 bg-white hover:bg-slate-50 transition">
-              <span class="text-sm font-extrabold text-arba-900">Berapa batas usia minimal untuk mendaftar sebagai santri baru?</span>
-              <i id="faq-icon-1" class="fa-solid fa-chevron-down text-xs text-slate-400 transition-transform"></i>
-            </button>
-            <div id="faq-body-1" class="px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-              Penerimaan santri terbuka mulai usia 5 tahun (jenjang Iqro dasar) hingga tingkat SD, SMP, dan SMA. Penempatan kelas dilakukan berdasarkan hasil pemetaan bacaan awal.
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+            <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm">
+                <img src="foto-kegiatan-1.jpg" alt="Kegiatan Santri 1" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=600&q=80';">
             </div>
-          </div>
-
-          <div class="border border-slate-200 rounded-2xl overflow-hidden">
-            <button type="button" onclick="toggleFaq(2)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 bg-white hover:bg-slate-50 transition">
-              <span class="text-sm font-extrabold text-arba-900">Kapan jadwal kegiatan belajar mengajar dilaksanakan?</span>
-              <i id="faq-icon-2" class="fa-solid fa-chevron-down text-xs text-slate-400 transition-transform"></i>
-            </button>
-            <div id="faq-body-2" class="hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-              Kegiatan halaqah berlangsung pada hari Senin hingga Jumat dengan pilihan sesi Pagi/Sore menyesuaikan jadwal sekolah formal santri.
+            <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm">
+                <img src="foto-kegiatan-2.jpg" alt="Kegiatan Santri 2" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=600&q=80';">
             </div>
-          </div>
-
-          <div class="border border-slate-200 rounded-2xl overflow-hidden">
-            <button type="button" onclick="toggleFaq(3)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 bg-white hover:bg-slate-50 transition">
-              <span class="text-sm font-extrabold text-arba-900">Bagaimana cara Wali Santri mendapatkan akun Portal Online?</span>
-              <i id="faq-icon-3" class="fa-solid fa-chevron-down text-xs text-slate-400 transition-transform"></i>
-            </button>
-            <div id="faq-body-3" class="hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-              Setelah santri terdaftar resmi, Admin Ma'had akan memberikan Nomor Induk Santri (NIS) dan kata sandi resmi untuk masuk melalui tombol "Masuk Portal" dengan peran Wali/Santri.
+            <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm">
+                <img src="foto-kegiatan-3.jpg" alt="Kegiatan Santri 3" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=600&q=80';">
             </div>
-          </div>
-
-          <div class="border border-slate-200 rounded-2xl overflow-hidden">
-            <button type="button" onclick="toggleFaq(4)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 bg-white hover:bg-slate-50 transition">
-              <span class="text-sm font-extrabold text-arba-900">Apakah tersedia keringanan biaya bagi santri yatim atau dhuafa?</span>
-              <i id="faq-icon-4" class="fa-solid fa-chevron-down text-xs text-slate-400 transition-transform"></i>
-            </button>
-            <div id="faq-body-4" class="hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-              Ya. Sebagai lembaga pembinaan berbasis sosial-dakwah, Rumah Tahfidz Al Arba menyediakan program beasiswa pendidikan Al-Qur'an bagi santri yatim dan keluarga yang membutuhkan.
+            <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm">
+                <img src="foto-kegiatan-4.jpg" alt="Kegiatan Santri 4" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=80';">
             </div>
-          </div>
+            <div class="col-span-2 sm:col-span-1 aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm">
+                <img src="foto-kegiatan-5.jpg" alt="Kegiatan Santri 5" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=80';">
+            </div>
         </div>
-      </div>
+    </section>
 
-      <!-- Pita CTA Ajakan Pendaftaran -->
-      <div class="rounded-3xl bg-arba-900 p-8 sm:p-12 text-white flex flex-col lg:flex-row lg:items-center justify-between gap-8 relative overflow-hidden">
-        <div class="space-y-3 max-w-2xl relative z-10">
-          <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-arba-300 text-[11px] font-extrabold uppercase tracking-wider">
-            Mari Bergabung Bersama Kami
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight">
-            Daftarkan Putra-Putri Anda Menjadi Bagian dari Keluarga Penghafal Al-Qur'an
-          </h2>
-          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Kuota setiap kelompok halaqah dibatasi agar setiap santri mendapatkan perhatian penuh dalam tahsin dan setoran hafalannya.
-          </p>
+    <!-- ================================================================== -->
+    <!-- 8. TESTIMONI WALI & SANTRI                                         -->
+    <!-- ================================================================== -->
+    <section class="bg-white border-y border-slate-200/80 py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <h2 class="text-2xl font-extrabold text-arba-900">Testimoni</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">
+                    Cerita wali dan santri tentang perjalanan belajar bersama Rumah Tahfidz Al Arba.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="bg-[#f4f7fb] border border-slate-200/80 rounded-2xl p-6 flex flex-col justify-between space-y-5">
+                    <div>
+                        <span class="text-2xl font-extrabold text-arba-400 leading-none select-none">&ldquo;&rdquo;</span>
+                        <p class="text-xs sm:text-sm italic text-slate-700 mt-2 leading-relaxed">
+                            &ldquo;Program pembelajaran terstruktur, pengajar sabar, dan kegiatan membantu santri lebih disiplin dalam murojaah.&rdquo;
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-arba-200/80 text-arba-800 flex items-center justify-center text-xs font-bold shrink-0">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-extrabold text-arba-900">Wali Santri Tahfizh</p>
+                            <p class="text-[11px] text-slate-500">Orang Tua Santri</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#f4f7fb] border border-slate-200/80 rounded-2xl p-6 flex flex-col justify-between space-y-5">
+                    <div>
+                        <span class="text-2xl font-extrabold text-arba-400 leading-none select-none">&ldquo;&rdquo;</span>
+                        <p class="text-xs sm:text-sm italic text-slate-700 mt-2 leading-relaxed">
+                            &ldquo;Bimbingan halaqah berjalan tertib dan penuh perhatian. Ustadz dan ustadzahnya sangat telaten membimbing anak-anak.&rdquo;
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-arba-200/80 text-arba-800 flex items-center justify-center text-xs font-bold shrink-0">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-extrabold text-arba-900">Wali Santri Tahsin</p>
+                            <p class="text-[11px] text-slate-500">Orang Tua Santri</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#f4f7fb] border border-slate-200/80 rounded-2xl p-6 flex flex-col justify-between space-y-5">
+                    <div>
+                        <span class="text-2xl font-extrabold text-arba-400 leading-none select-none">&ldquo;&rdquo;</span>
+                        <p class="text-xs sm:text-sm italic text-slate-700 mt-2 leading-relaxed">
+                            &ldquo;Pengajarnya ramah, telaten, dan disiplin. Melalui portal wali, kami juga mudah memantau setoran dan kehadiran anak.&rdquo;
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-arba-200/80 text-arba-800 flex items-center justify-center text-xs font-bold shrink-0">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-extrabold text-arba-900">Wali Santri Halaqah</p>
+                            <p class="text-[11px] text-slate-500">Orang Tua Santri</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div class="flex flex-wrap items-center gap-3 shrink-0 relative z-10">
-          <button
-            type="button"
-            onclick="openDaftarModal()"
-            class="px-6 py-3.5 rounded-xl bg-arba-400 hover:bg-arba-500 text-arba-950 font-extrabold text-xs sm:text-sm transition flex items-center gap-2 shadow-lg"
-          >
-            <span>Isi Formulir Pendaftaran</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </button>
-          <button
-            type="button"
-            onclick="openLoginModal('Wali/Santri')"
-            class="px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-xs sm:text-sm transition"
-          >
-            Login Portal
-          </button>
+    <!-- ================================================================== -->
+    <!-- 9. FAQ & FOTO KEBERSAMAAN + PITA AJAKAN PENDAFTARAN (CTA)          -->
+    <!-- ================================================================== -->
+    <section id="pendaftaran" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+            <!-- Kiri: Foto Kebersamaan + Caption Overlay -->
+            <div class="lg:col-span-5 relative rounded-3xl overflow-hidden min-h-[290px] bg-arba-900 shadow-sm">
+                <img src="foto-kebersamaan.jpg" alt="Pembelajaran Terarah & Lingkungan Qur'ani" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=80';">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/25 to-transparent"></div>
+                <div class="absolute bottom-5 left-5 right-5 border-l-[3px] border-arba-400 pl-3.5 text-white">
+                    <p class="text-sm sm:text-base font-extrabold leading-snug">
+                        Pembelajaran terarah, lingkungan Qur'ani, hasil yang bermakna.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Kanan: Daftar FAQ Interaktif -->
+            <div class="lg:col-span-7 space-y-3.5">
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+                    <button type="button" onclick="toggleFaq(0)" class="w-full flex items-center justify-between gap-2 text-left">
+                        <h3 class="text-xs sm:text-sm font-extrabold text-arba-900">Bagaimana alur pendaftaran santri baru?</h3>
+                        <span id="faq-icon-0" class="text-slate-500 font-bold text-base shrink-0">&minus;</span>
+                    </button>
+                    <p id="faq-body-0" class="text-xs text-slate-600 mt-2.5 leading-relaxed">
+                        Calon wali santri mengisi formulir pendaftaran online melalui tombol <strong>Daftar Santri</strong>, mengikuti asesmen bacaan/hafalan singkat, lalu mendapatkan jadwal penempatan kelas halaqah.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+                    <button type="button" onclick="toggleFaq(1)" class="w-full flex items-center justify-between gap-2 text-left">
+                        <h3 class="text-xs sm:text-sm font-extrabold text-arba-900">Apakah wali bisa memantau progres anak?</h3>
+                        <span id="faq-icon-1" class="text-slate-500 font-bold text-base shrink-0">&minus;</span>
+                    </button>
+                    <p id="faq-body-1" class="text-xs text-slate-600 mt-2.5 leading-relaxed">
+                        Ya. Melalui Portal Wali Santri, orang tua dapat memantau kehadiran harian, catatan setoran mutaba'ah, status infaq bulanan, serta mengunduh rapor evaluasi semester secara berkala.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+                    <button type="button" onclick="toggleFaq(2)" class="w-full flex items-center justify-between gap-2 text-left">
+                        <h3 class="text-xs sm:text-sm font-extrabold text-arba-900">Apa saja materi pembelajaran di Rumah Tahfidz Al Arba?</h3>
+                        <span id="faq-icon-2" class="text-slate-500 font-bold text-base shrink-0">&minus;</span>
+                    </button>
+                    <p id="faq-body-2" class="text-xs text-slate-600 mt-2.5 leading-relaxed">
+                        Iqro, tahsin, tajwid, tahfizh Al-Qur'an, akidah/tauhid, doa harian, adab, akhlak, serta pembiasaan ibadah — disusun bertahap sesuai usia dan kemampuan santri.
+                    </p>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ======================================================================
-       9. FOOTER (4 KOLOM)
-       ====================================================================== -->
-  <footer id="kontak" class="bg-arba-950 text-slate-300 pt-16 pb-10 border-t border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
-        <!-- Kolom 1: Profil & Kontak -->
-        <div class="lg:col-span-4 space-y-4">
-          <div class="flex items-center gap-3">
-            <img
-              data-media-key="logo_lembaga"
-              src="https://via.placeholder.com/100/1e304b/ffffff?text=Al+Arba"
-              alt="Logo Rumah Tahfidz Al Arba"
-              class="w-10 h-10 rounded-xl object-cover border border-white/15"
-            >
+    <!-- Pita Ajakan Bergabung -->
+    <section class="bg-arba-900 text-white py-9 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
             <div>
-              <p class="text-base font-extrabold text-white leading-none">Rumah Tahfidz Al Arba</p>
-              <p class="text-[11px] text-arba-300 mt-1">Generasi Qur'ani & Berakhlak Mulia</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight">Mulai Perjalanan Qur'ani Bersama Al Arba</h2>
+                <p class="text-xs sm:text-sm text-arba-200 mt-1">Bersama membentuk generasi Qur'ani yang berakhlak mulia.</p>
             </div>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed">
-            Lembaga pendidikan non-formal pembinaan tahsin, tahfizh Al-Qur'an, dan penanaman adab Islami bagi anak dan remaja.
-          </p>
-          <div class="space-y-2 text-xs text-slate-300 pt-1">
-            <p class="flex items-start gap-2.5">
-              <i class="fa-solid fa-location-dot text-arba-400 mt-0.5"></i>
-              <span>Kawasan Dago, Kecamatan Coblong, Kota Bandung, Jawa Barat</span>
-            </p>
-            <p class="flex items-center gap-2.5">
-              <i class="fa-brands fa-whatsapp text-emerald-400"></i>
-              <span>+62 812-2000-4488 (Sekretariat)</span>
-            </p>
-          </div>
+            <div class="flex flex-wrap items-center gap-3 shrink-0">
+                <button type="button" onclick="openDaftarModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-arba-700 hover:bg-arba-600 text-white text-xs font-extrabold transition">
+                    <span>Daftar Santri</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+                <button type="button" onclick="openLoginModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold border border-white/20 transition">
+                    <i class="fa-solid fa-right-to-bracket text-xs"></i>
+                    <span>Masuk Portal</span>
+                </button>
+            </div>
         </div>
+    </section>
 
-        <!-- Kolom 2: Navigasi -->
-        <div class="lg:col-span-2 space-y-3">
-          <h3 class="text-xs font-extrabold uppercase tracking-wider text-white">Navigasi</h3>
-          <ul class="space-y-2.5 text-xs text-slate-400">
-            <li><a href="#beranda" class="hover:text-white transition">Beranda</a></li>
-            <li><a href="#tentang" class="hover:text-white transition">Visi & Misi</a></li>
-            <li><a href="#program" class="hover:text-white transition">Program Unggulan</a></li>
-            <li><a href="#kegiatan" class="hover:text-white transition">Galeri Kegiatan</a></li>
-            <li><a href="#informasi" class="hover:text-white transition">FAQ Pendaftaran</a></li>
-          </ul>
+    <!-- ================================================================== -->
+    <!-- 10. FOOTER 4 KOLOM (PROFIL/KONTAK, TENTANG, PORTAL, BERLANGGANAN)  -->
+    <!-- ================================================================== -->
+    <footer id="kontak" class="bg-arba-900 text-slate-300 pt-12 pb-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-10 border-b border-white/10 text-xs">
+                <!-- Kolom 1: Brand & Kontak -->
+                <div class="lg:col-span-4 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0">
+                            <img src="logo sorotan.png" alt="Logo Al Arba" class="w-full h-full object-contain" onerror="this.style.display='none';">
+                        </div>
+                        <div>
+                            <span class="block text-sm font-extrabold text-white">Rumah Tahfidz Al Arba</span>
+                            <span class="block text-[11px] text-arba-300">Pendidikan Al-Qur'an &amp; Tahfidz</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-300/90 leading-relaxed max-w-xs">
+                        Lembaga pendidikan Al-Qur'an yang membina generasi Qur'ani berakidah lurus dan berakhlak mulia.
+                    </p>
+                    <div class="space-y-2 text-slate-300">
+                        <p class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-arba-400 mt-0.5"></i>
+                            <span>Komplek Pendidikan Rumah Tahfidz Al Arba</span>
+                        </p>
+                        <p class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-arba-400"></i>
+                            <span class="font-mono">Sekretariat &amp; Informasi Pendaftaran</span>
+                        </p>
+                        <p class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-envelope text-arba-400"></i>
+                            <span>sekretariat@rumahtahfidzalarba.id</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kolom 2: Tentang -->
+                <div class="lg:col-span-2 space-y-3">
+                    <h3 class="text-xs font-extrabold text-white uppercase tracking-wider">Tentang</h3>
+                    <ul class="space-y-2 text-slate-300">
+                        <li><a href="#beranda" class="hover:text-white transition">Beranda</a></li>
+                        <li><a href="#tentang" class="hover:text-white transition">Visi &amp; Misi</a></li>
+                        <li><a href="#program" class="hover:text-white transition">Program Kelas</a></li>
+                        <li><a href="#kegiatan" class="hover:text-white transition">Foto Kegiatan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Portal -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h3 class="text-xs font-extrabold text-white uppercase tracking-wider">Portal &amp; Layanan</h3>
+                    <ul class="space-y-2 text-slate-300">
+                        <li><button type="button" onclick="openLoginModal('Wali/Santri')" class="hover:text-white transition">Portal Wali Santri</button></li>
+                        <li><button type="button" onclick="openLoginModal('Guru/Pengajar')" class="hover:text-white transition">Portal Guru / Pengajar</button></li>
+                        <li><button type="button" onclick="openLoginModal('Admin')" class="hover:text-white transition">Portal Admin / Pengelola</button></li>
+                        <li><button type="button" onclick="openDaftarModal()" class="hover:text-white transition">Pendaftaran Santri Baru</button></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 4: Berlangganan Info -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h3 class="text-xs font-extrabold text-white uppercase tracking-wider">Info Terbaru</h3>
+                    <p class="text-slate-300/90 leading-relaxed">
+                        Dapatkan informasi kegiatan halaqah, jadwal ujian, dan pengumuman lembaga.
+                    </p>
+                    <form onsubmit="handleSubscribeInfo(event)" class="flex items-center gap-2 pt-1">
+                        <input type="email" id="subscribe-email" required placeholder="Masukkan email Anda" class="w-full px-3 py-2 rounded-xl bg-white/10 border border-white/15 text-xs text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-arba-400">
+                        <button type="submit" aria-label="Kirim Email" class="px-3.5 py-2 rounded-xl bg-arba-600 hover:bg-arba-500 text-white text-xs font-bold transition shrink-0">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </form>
+                    <p id="subscribe-feedback" class="hidden text-[11px] text-emerald-300 font-semibold"></p>
+                </div>
+            </div>
+
+            <div class="pt-5 text-center text-[11px] text-slate-400">
+                &copy; 2026 Rumah Tahfidz Al Arba. Semua hak dilindungi.
+            </div>
         </div>
+    </footer>
 
-        <!-- Kolom 3: Portal & Layanan -->
-        <div class="lg:col-span-3 space-y-3">
-          <h3 class="text-xs font-extrabold uppercase tracking-wider text-white">Portal Sistem</h3>
-          <ul class="space-y-2.5 text-xs text-slate-400">
-            <li><button type="button" onclick="openLoginModal('Wali/Santri')" class="hover:text-white transition">Portal Wali / Santri</button></li>
-            <li><button type="button" onclick="openLoginModal('Guru/Pengajar')" class="hover:text-white transition">Portal Guru / Pengajar</button></li>
-            <li><button type="button" onclick="openLoginModal('Admin')" class="hover:text-white transition">Portal Admin / Pengelola</button></li>
-            <li><button type="button" onclick="openDaftarModal()" class="hover:text-white transition">Pendaftaran Santri Baru</button></li>
-          </ul>
+    <!-- ================================================================== -->
+    <!-- MODAL 1: LOGIN BERBASIS PERAN (WALI/SANTRI, GURU/PENGAJAR, ADMIN)  -->
+    <!-- ================================================================== -->
+    <div id="login-modal" onclick="if(event.target === this) closeLoginModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="bg-arba-900 text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-shield-halved text-arba-300"></i>
+                    <h3 class="text-sm font-extrabold">Masuk Portal Sistem Al Arba</h3>
+                </div>
+                <button type="button" onclick="closeLoginModal()" aria-label="Tutup Modal Login" class="text-arba-200 hover:text-white text-sm">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form onsubmit="handleLoginSubmit(event)" class="p-6 space-y-4 text-xs">
+                <div>
+                    <label for="login-role" class="block font-bold text-slate-700 mb-1.5">Pilih Peran Akses (Role)</label>
+                    <select id="login-role" onchange="updateLoginPlaceholder()" class="w-full px-3.5 py-2.5 border border-slate-200 rounded-xl bg-slate-50 font-bold text-arba-900 focus:ring-2 focus:ring-arba-400 focus:outline-none">
+                        <option value="Wali/Santri">Wali / Santri</option>
+                        <option value="Guru/Pengajar">Guru / Pengajar</option>
+                        <option value="Admin">Admin / Pengelola</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label id="login-id-label" for="login-username" class="block font-bold text-slate-700 mb-1.5">ID Pengguna / NIS Santri</label>
+                    <input type="text" id="login-username" required autocomplete="username" placeholder="Contoh: SNT-001" class="w-full px-3.5 py-2.5 border border-slate-200 rounded-xl bg-slate-50 font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
+                </div>
+
+                <div>
+                    <label for="login-password" class="block font-bold text-slate-700 mb-1.5">Kata Sandi</label>
+                    <input type="password" id="login-password" required autocomplete="current-password" placeholder="Masukkan kata sandi" class="w-full px-3.5 py-2.5 border border-slate-200 rounded-xl bg-slate-50 font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
+                </div>
+
+                <div id="login-alert" class="hidden p-3 rounded-xl text-xs font-semibold bg-rose-50 border border-rose-200 text-rose-800"></div>
+
+                <button type="submit" id="btn-login-submit" class="w-full py-3 rounded-xl bg-arba-800 hover:bg-arba-900 text-white font-extrabold shadow-md transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-right-to-bracket"></i>
+                    <span>Masuk Ke Sistem</span>
+                </button>
+            </form>
         </div>
-
-        <!-- Kolom 4: Berlangganan Info -->
-        <div class="lg:col-span-3 space-y-3">
-          <h3 class="text-xs font-extrabold uppercase tracking-wider text-white">Info Kegiatan & Penerimaan</h3>
-          <p class="text-xs text-slate-400 leading-relaxed">
-            Masukkan nomor WhatsApp atau email Anda untuk menerima pemberitahuan gelombang pendaftaran santri berikutnya.
-          </p>
-          <form onsubmit="handleSubscribeInfo(event)" class="flex gap-2">
-            <input
-              type="text"
-              id="subscribe-contact"
-              required
-              placeholder="No. WA / Email Anda..."
-              class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/15 text-xs text-white placeholder:text-slate-400 focus:outline-none focus:border-arba-400"
-            >
-            <button type="submit" aria-label="Kirim" class="px-4 py-2.5 rounded-xl bg-arba-400 hover:bg-arba-500 text-arba-950 font-extrabold text-xs transition shrink-0">
-              <i class="fa-solid fa-paper-plane"></i>
-            </button>
-          </form>
-          <p id="subscribe-feedback" class="hidden text-[11px] text-emerald-400 font-semibold"></p>
-        </div>
-      </div>
-
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
-        <p>&copy; 2026 Rumah Tahfidz Al Arba. Seluruh hak cipta dilindungi.</p>
-        <p>Sistem Informasi Mutaba'ah & Akademik Santri</p>
-      </div>
     </div>
-  </footer>
-<!-- ======================================================================
-       10. MODAL LOGIN BERBASIS PERAN (APPS SCRIPT & VERCEL)
-       ====================================================================== -->
-  <div id="login-modal" class="hidden fixed inset-0 z-50 bg-arba-950/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
-      <!-- Header Modal -->
-      <div class="bg-arba-900 px-6 py-5 text-white flex items-center justify-between">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-arba-300">
-            <i class="fa-solid fa-shield-halved text-lg"></i>
-          </div>
-          <div>
-            <h3 class="text-base font-extrabold leading-tight">Masuk Portal Al Arba</h3>
-            <p class="text-[11px] text-arba-300 mt-0.5">Silakan masukkan identitas akun Anda</p>
-          </div>
+
+    <!-- ================================================================== -->
+    <!-- MODAL 2: FORMULIR PENDAFTARAN SANTRI BARU (WHATSAPP SEKRETARIAT)   -->
+    <!-- ================================================================== -->
+    <div id="daftar-modal" onclick="if(event.target === this) closeDaftarModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="bg-arba-900 text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-user-plus text-arba-300"></i>
+                    <h3 class="text-sm font-extrabold">Pendaftaran Santri Baru Al Arba</h3>
+                </div>
+                <button type="button" onclick="closeDaftarModal()" aria-label="Tutup Modal Pendaftaran" class="text-arba-200 hover:text-white text-sm">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form onsubmit="handleDaftarSubmit(event)" class="p-6 space-y-3.5 text-xs">
+                <div>
+                    <label for="daftar-nama" class="block font-bold text-slate-700 mb-1">Nama Lengkap Calon Santri</label>
+                    <input type="text" id="daftar-nama" required placeholder="Contoh: Muhammad Rayyan" class="w-full px-3.5 py-2.5 border border-slate-200 rounded-xl bg-slate-50 font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="daftar-usia" class="block font-bold text-slate-700 mb-1">Usia / Kelas Sekolah</label>
+                        <input type="text" id="daftar-usia" required placeholder="Contoh: 8 Thn / 2 SD" class="w-full px-3.5 py-2.5 border border-slate-200 rounded-xl bg-slate-50 font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
+                    </div>
+                    <div>
+                        <label for="daftar-program" class="block font-bold text-slate-700 mb-1">Program Pilihan</label>
+                        <select id="daftar-program" class="w-full px-3 py-2.5 border border-slate-200 rounded-xl bg-slate-50 font-bold text-arba-900 focus:ring-2 focus:ring-arba-400 focus:outline-none">
+                            <option value="Iqro & Pembinaan Adab">Iqro &amp; Adab</option>
+                            <option value="Tahsin & Tajwid">Tahsin &amp; Tajwid</option>
+                            <option value="Tahfizh Al-Qur'an">Tahfizh Al-Qur'an</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="daftar-ortu" class="block font-bold text-slate-700 mb-1">Nama Orang Tua / Wali</label>
+                    <input type="text" id="daftar-ortu" required placeholder="Nama Ayah / Bunda" class="w-full px-3.5 py-2.5 border border-slate-200 rounded-xl bg-slate-50 font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
+                </div>
+
+                <div>
+                    <label for="daftar-wa" class="block font-bold text-slate-700 mb-1">Nomor WhatsApp Wali Aktif</label>
+                    <input type="tel" id="daftar-wa" required placeholder="Contoh: 081234567890" class="w-full px-3.5 py-2.5 border border-slate-200 rounded-xl bg-slate-50 font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
+                </div>
+
+                <div id="daftar-feedback" class="hidden p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold leading-relaxed"></div>
+
+                <button type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold shadow-md transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                    <span>Kirim Formulir via WhatsApp</span>
+                </button>
+            </form>
         </div>
-        <button type="button" onclick="closeLoginModal()" aria-label="Tutup" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
-      </div>
-
-      <!-- Body Form Login -->
-      <form onsubmit="handleLoginSubmit(event)" class="p-6 space-y-4">
-        <div id="login-alert" class="hidden"></div>
-
-        <div>
-          <label for="login-role" class="block text-xs font-extrabold text-slate-700 mb-1.5">Peran Akses (Role)</label>
-          <select
-            id="login-role"
-            required
-            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-800 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-arba-400 focus:outline-none"
-          >
-            <option value="Wali/Santri">Wali / Santri</option>
-            <option value="Guru/Pengajar">Guru / Pengajar</option>
-            <option value="Admin">Admin / Pengelola</option>
-          </select>
-        </div>
-
-        <div>
-          <label for="login-username" class="block text-xs font-extrabold text-slate-700 mb-1.5">ID Pengguna / NIS Santri</label>
-          <input
-            type="text"
-            id="login-username"
-            required
-            autocomplete="username"
-            placeholder="Contoh: S-001 atau G-001"
-            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-arba-400 focus:outline-none"
-          >
-        </div>
-
-        <div>
-          <label for="login-password" class="block text-xs font-extrabold text-slate-700 mb-1.5">Kata Sandi</label>
-          <div class="relative">
-            <input
-              type="password"
-              id="login-password"
-              required
-              autocomplete="current-password"
-              placeholder="Masukkan kata sandi..."
-              class="w-full px-3.5 py-2.5 pr-10 rounded-xl border border-slate-300 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-arba-400 focus:outline-none"
-            >
-            <button
-              type="button"
-              onclick="togglePasswordVisibility()"
-              aria-label="Lihat Kata Sandi"
-              class="absolute inset-y-0 right-0 px-3 text-slate-400 hover:text-slate-600 text-xs"
-            >
-              <i id="login-eye-icon" class="fa-solid fa-eye"></i>
-            </button>
-          </div>
-        </div>
-
-        <button
-          type="submit"
-          id="btn-login-submit"
-          class="w-full py-3 rounded-xl bg-arba-900 hover:bg-arba-800 text-white font-extrabold text-xs shadow-md transition flex items-center justify-center gap-2"
-        >
-          <i class="fa-solid fa-right-to-bracket"></i>
-          <span>Masuk Ke Sistem</span>
-        </button>
-
-        <p class="text-[11px] text-center text-slate-400 pt-1">
-          Lupa ID atau kata sandi? Hubungi Admin Sekretariat Ma'had.
-        </p>
-      </form>
     </div>
-  </div>
 
-  <!-- ======================================================================
-       11. MODAL PENDAFTARAN SANTRI BARU (WHATSAPP SEKRETARIAT)
-       ====================================================================== -->
-  <div id="daftar-modal" class="hidden fixed inset-0 z-50 bg-arba-950/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
-      <div class="bg-arba-900 px-6 py-5 text-white flex items-center justify-between">
-        <div>
-          <h3 class="text-base font-extrabold">Pendaftaran Santri Baru</h3>
-          <p class="text-[11px] text-arba-300 mt-0.5">Data akan diteruskan ke WhatsApp Sekretariat Al Arba</p>
-        </div>
-        <button type="button" onclick="closeDaftarModal()" aria-label="Tutup" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
-      </div>
+    <!-- ================================================================== -->
+    <!-- CLIENT SCRIPT LANDING PAGE & AUTENTIKASI PORTAL                    -->
+    <!-- ================================================================== -->
+    <script>
+        // Konfigurasi URL Web App & Nomor WhatsApp Sekretariat (Ganti nomor WA resmi bila perlu)
+        const SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwSr3c1A9B4PP7KxWSle_D_qL_NZdkSxm_PWOB8CG4YG53a5IpUdZlFtpDvy-cPjmArNA/exec";
+        const WHATSAPP_SEKRETARIAT = "6285174075889";
 
-      <form onsubmit="handleDaftarSubmit(event)" class="p-6 space-y-3.5">
-        <div>
-          <label class="block text-xs font-extrabold text-slate-700 mb-1">Nama Lengkap Calon Santri</label>
-          <input type="text" id="daftar-nama" required placeholder="Nama lengkap anak..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
-        </div>
+        // ====================================================================
+        // 1. HERO SLIDESHOW OTOMATIS & MANUAL
+        // ====================================================================
+        const HERO_SLIDES = [
+            {
+                src: "foto-hero-1.jpg",
+                fallback: "https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=1600&q=80",
+                eyebrow: "Lembaga Pendidikan Al-Qur'an • Rumah Tahfidz Al Arba",
+                title: "Mewujudkan Generasi Qur'ani yang Berakhlak",
+                subtitle: "Pembelajaran Al-Qur'an, hafalan, adab, dan komunikasi wali dalam satu ekosistem yang rapi, terukur, dan penuh keteladanan."
+            },
+            {
+                src: "foto-hero-2.jpg",
+                fallback: "https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=1600&q=80",
+                eyebrow: "Tahsin, Tahfidz & Pembinaan Adab",
+                title: "Bimbingan Bertahap & Penuh Keteladanan",
+                subtitle: "Setiap santri dibimbing sesuai tingkat kemampuan bacaan dan hafalannya dengan pemantauan rutin oleh asatidz."
+            },
+            {
+                src: "foto-hero-3.jpg",
+                fallback: "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=1600&q=80",
+                eyebrow: "Sinergi Rumah Tahfidz & Orang Tua",
+                title: "Transparan, Terarah & Terdokumentasi",
+                subtitle: "Akses mudah bagi wali santri untuk memantau setoran mutaba'ah, kehadiran halaqah, infaq, dan rapor evaluasi."
+            },
+            {
+                src: "foto-hero-4.jpg",
+                fallback: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=80",
+                eyebrow: "Lingkungan Belajar Islami",
+                title: "Menumbuhkan Cinta Al-Qur'an Sejak Dini",
+                subtitle: "Membiasakan adab mulia, kecintaan pada Al-Qur'an, serta semangat muroja'ah dalam keseharian santri."
+            }
+        ];
 
-        <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-extrabold text-slate-700 mb-1">Usia / Kelas Sekolah</label>
-            <input type="text" id="daftar-usia" required placeholder="Contoh: 8 Th / 2 SD" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
-          </div>
-          <div>
-            <label class="block text-xs font-extrabold text-slate-700 mb-1">Program Pilihan</label>
-            <select id="daftar-program" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-bold bg-slate-50 focus:ring-2 focus:ring-arba-400 focus:outline-none">
-              <option value="Iqro & Tahsin Tajwid">Iqro & Tahsin Tajwid</option>
-              <option value="Tahfizh Al-Qur'an">Tahfizh Al-Qur'an</option>
-              <option value="Adab, Doa & Tauhid">Adab, Doa & Tauhid</option>
-            </select>
-          </div>
-        </div>
+        let currentHeroIdx = 0;
+        let heroAutoTimer = null;
 
-        <div>
-          <label class="block text-xs font-extrabold text-slate-700 mb-1">Nama Orang Tua / Wali</label>
-          <input type="text" id="daftar-wali" required placeholder="Nama ayah / ibu..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
-        </div>
+        function setHeroSlide(idx) {
+            currentHeroIdx = idx % HERO_SLIDES.length;
+            const slide = HERO_SLIDES[currentHeroIdx];
+            const imgEl = document.getElementById("hero-slide-img");
+            if (imgEl) {
+                imgEl.onerror = function() {
+                    this.onerror = null;
+                    this.src = slide.fallback;
+                };
+                imgEl.src = slide.src;
+            }
+            document.getElementById("hero-eyebrow").innerText = slide.eyebrow;
+            document.getElementById("hero-title").innerText = slide.title;
+            document.getElementById("hero-subtitle").innerText = slide.subtitle;
 
-        <div>
-          <label class="block text-xs font-extrabold text-slate-700 mb-1">Alamat Domisili</label>
-          <input type="text" id="daftar-alamat" required placeholder="Kelurahan / Kecamatan..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold focus:ring-2 focus:ring-arba-400 focus:outline-none">
-        </div>
-
-        <button type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-md transition flex items-center justify-center gap-2">
-          <i class="fa-brands fa-whatsapp text-base"></i>
-          <span>Kirim Pendaftaran via WhatsApp</span>
-        </button>
-      </form>
-    </div>
-  </div>
-
-  <!-- ======================================================================
-       12. JAVASCRIPT LENGKAP (HERO SLIDER, MEDIA SHEETS, MOCKUP, & LOGIN)
-       ====================================================================== -->
-  <script>
-    // Ganti dengan URL /exec hasil Deploy Web App (Who has access: Anyone)
-    const SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwSr3c1A9B4PP7KxWSle_D_qL_NZdkSxm_PWOB8CG4YG53a5IpUdZlFtpDvy-cPjmArNA/exec";
-    const WA_SEKRETARIAT = "6281220004488";
-
-    // Data 4 Slide Hero Banner
-    const HERO_SLIDES = [
-      {
-        key: "hero_1",
-        img: "https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=1600&q=80",
-        badge: "Penerimaan Santri Baru & Pembinaan Halaqah",
-        title: "Mewujudkan Generasi Qur'ani yang Berakhlak Mulia",
-        desc: "Pendampingan tahsin, tahfizh Al-Qur'an bersanad, dan penanaman adab Islami secara bertahap dengan laporan perkembangan harian yang terhubung langsung ke orang tua."
-      },
-      {
-        key: "hero_2",
-        img: "https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=1600&q=80",
-        badge: "Kurikulum Tahsin & Tahfizh Terstruktur",
-        title: "Memperbaiki Bacaan Sesuai Kaidah Tajwid & Makhraj",
-        desc: "Bimbingan intensif kelompok kecil (halaqah) agar setiap huruf Al-Qur'an dilafalkan dengan fasih sebelum melangkah ke target hafalan juz demi juz."
-      },
-      {
-        key: "hero_3",
-        img: "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=1600&q=80",
-        badge: "Program Ujian Tasmi' & Muraja'ah",
-        title: "Menjaga Kekuatan Hafalan Melalui Tasmi' Berkala",
-        desc: "Setiap santri dibimbing untuk mengokohkan hafalan lama melalui jadwal muraja'ah harian dan ujian tasmi' 1 juz sekali duduk."
-      },
-      {
-        key: "hero_4",
-        img: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=80",
-        badge: "Sinergi Pengajar & Orang Tua",
-        title: "Buku Mutaba'ah Digital & Rapor Terintegrasi",
-        desc: "Wali santri dapat memantau capaian setoran harian, kehadiran halaqah, hingga evaluasi rapor semester secara transparan dari rumah."
-      }
-    ];
-
-    let currentHeroIndex = 0;
-    let heroAutoTimer = null;
-
-    function setHeroSlide(index) {
-      currentHeroIndex = index;
-      const slide = HERO_SLIDES[index];
-      if (!slide) return;
-
-      const imgEl = document.getElementById("hero-slide-img");
-      const badgeEl = document.getElementById("hero-slide-badge");
-      const titleEl = document.getElementById("hero-slide-title");
-      const descEl = document.getElementById("hero-slide-desc");
-
-      if (imgEl) {
-        imgEl.setAttribute("data-media-key", slide.key);
-        imgEl.src = slide.img;
-      }
-      if (badgeEl) badgeEl.innerText = slide.badge;
-      if (titleEl) titleEl.innerText = slide.title;
-      if (descEl) descEl.innerText = slide.desc;
-
-      for (let i = 0; i < HERO_SLIDES.length; i++) {
-        const dot = document.getElementById("hero-dot-" + i);
-        if (!dot) continue;
-        dot.className = (i === index)
-          ? "w-6 h-2 rounded-full bg-arba-400 transition-all"
-          : "w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all";
-      }
-    }
-
-    function startHeroAutoSlide() {
-      if (heroAutoTimer) clearInterval(heroAutoTimer);
-      heroAutoTimer = setInterval(() => {
-        const next = (currentHeroIndex + 1) % HERO_SLIDES.length;
-        setHeroSlide(next);
-      }, 6500);
-    }
-
-    function applyHomepageMedia(res) {
-      if (!res || !res.success || !res.media) return;
-      const media = res.media;
-
-      HERO_SLIDES.forEach(slide => {
-        if (media[slide.key]) {
-          slide.img = media[slide.key];
+            for (let i = 0; i < HERO_SLIDES.length; i++) {
+                const dot = document.getElementById("hero-dot-" + i);
+                if (!dot) continue;
+                dot.className = (i === currentHeroIdx)
+                    ? "w-6 h-2 rounded-full bg-arba-400 transition-all"
+                    : "w-2 h-2 rounded-full bg-white/70 hover:bg-white transition-all";
+            }
         }
-      });
 
-      document.querySelectorAll("[data-media-key]").forEach(el => {
-        const key = el.getAttribute("data-media-key");
-        if (key && media[key]) {
-          el.src = media[key];
+        function startHeroAutoSlide() {
+            if (heroAutoTimer) clearInterval(heroAutoTimer);
+            heroAutoTimer = setInterval(() => {
+                setHeroSlide(currentHeroIdx + 1);
+            }, 6500);
         }
-      });
-    }
 
-    function initHomepageMedia() {
-      if (typeof google !== "undefined" && google.script && google.script.run) {
-        google.script.run
-          .withSuccessHandler(applyHomepageMedia)
-          .getHomepageMedia();
-      } else {
-        fetch(SCRIPT_WEBAPP_URL + "?action=getHomepageMedia", {
-          method: "GET",
-          redirect: "follow",
-          cache: "no-store"
-        })
-          .then(r => r.json())
-          .then(applyHomepageMedia)
-          .catch(() => {});
-      }
-    }
-
-    function toggleMobileMenu() {
-      const menu = document.getElementById("mobile-menu");
-      if (menu) menu.classList.toggle("hidden");
-    }
-
-    function switchMockupTab(tab) {
-      const mBody = document.getElementById("mockup-body-mutabaah");
-      const iBody = document.getElementById("mockup-body-infaq");
-      const mBtn = document.getElementById("mockup-tab-mutabaah");
-      const iBtn = document.getElementById("mockup-tab-infaq");
-      if (!mBody || !iBody || !mBtn || !iBtn) return;
-
-      if (tab === "mutabaah") {
-        mBody.classList.remove("hidden");
-        iBody.classList.add("hidden");
-        mBtn.className = "py-1.5 rounded-lg bg-white text-[#3a0d1e] shadow-sm transition";
-        iBtn.className = "py-1.5 rounded-lg text-rose-100/80 hover:text-white transition";
-      } else {
-        mBody.classList.add("hidden");
-        iBody.classList.remove("hidden");
-        iBtn.className = "py-1.5 rounded-lg bg-white text-[#3a0d1e] shadow-sm transition";
-        mBtn.className = "py-1.5 rounded-lg text-rose-100/80 hover:text-white transition";
-      }
-    }
-
-    function toggleFaq(idx) {
-      const body = document.getElementById("faq-body-" + idx);
-      const icon = document.getElementById("faq-icon-" + idx);
-      if (!body) return;
-      const isHidden = body.classList.contains("hidden");
-      body.classList.toggle("hidden");
-      if (icon) {
-        icon.style.transform = isHidden ? "rotate(180deg)" : "rotate(0deg)";
-      }
-    }
-
-    function handleSubscribeInfo(e) {
-      e.preventDefault();
-      const input = document.getElementById("subscribe-contact");
-      const fb = document.getElementById("subscribe-feedback");
-      if (input && fb) {
-        fb.innerText = "Terima kasih! Kontak (" + input.value.trim() + ") telah dicatat untuk info penerimaan santri.";
-        fb.classList.remove("hidden");
-        input.value = "";
-      }
-    }
-
-    function openDaftarModal(defaultProgram) {
-      const modal = document.getElementById("daftar-modal");
-      const progSelect = document.getElementById("daftar-program");
-      if (defaultProgram && progSelect) {
-        progSelect.value = defaultProgram;
-      }
-      if (modal) modal.classList.remove("hidden");
-    }
-
-    function closeDaftarModal() {
-      const modal = document.getElementById("daftar-modal");
-      if (modal) modal.classList.add("hidden");
-    }
-
-    function handleDaftarSubmit(e) {
-      e.preventDefault();
-      const nama = document.getElementById("daftar-nama").value.trim();
-      const usia = document.getElementById("daftar-usia").value.trim();
-      const program = document.getElementById("daftar-program").value;
-      const wali = document.getElementById("daftar-wali").value.trim();
-      const alamat = document.getElementById("daftar-alamat").value.trim();
-
-      const pesan =
-        "Assalamu'alaikum Admin Rumah Tahfidz Al Arba,%0A%0A" +
-        "Saya ingin mendaftarkan calon santri baru:%0A" +
-        "• *Nama Santri:* " + encodeURIComponent(nama) + "%0A" +
-        "• *Usia/Kelas:* " + encodeURIComponent(usia) + "%0A" +
-        "• *Program:* " + encodeURIComponent(program) + "%0A" +
-        "• *Nama Wali:* " + encodeURIComponent(wali) + "%0A" +
-        "• *Alamat:* " + encodeURIComponent(alamat) + "%0A%0A" +
-        "Mohon informasi jadwal pemetaan bacaan. Terima kasih.";
-
-      window.open("https://wa.me/" + WA_SEKRETARIAT + "?text=" + pesan, "_blank");
-      closeDaftarModal();
-    }
-
-    function openLoginModal(defaultRole) {
-      const modal = document.getElementById("login-modal");
-      const roleSelect = document.getElementById("login-role");
-      const alertBox = document.getElementById("login-alert");
-
-      if (alertBox) alertBox.classList.add("hidden");
-      if (defaultRole && roleSelect) {
-        roleSelect.value = defaultRole;
-      }
-      if (modal) modal.classList.remove("hidden");
-    }
-
-    function closeLoginModal() {
-      const modal = document.getElementById("login-modal");
-      const alertBox = document.getElementById("login-alert");
-      if (modal) modal.classList.add("hidden");
-      if (alertBox) alertBox.classList.add("hidden");
-    }
-
-    function togglePasswordVisibility() {
-      const passInput = document.getElementById("login-password");
-      const eyeIcon = document.getElementById("login-eye-icon");
-      if (!passInput) return;
-
-      if (passInput.type === "password") {
-        passInput.type = "text";
-        if (eyeIcon) eyeIcon.className = "fa-solid fa-eye-slash";
-      } else {
-        passInput.type = "password";
-        if (eyeIcon) eyeIcon.className = "fa-solid fa-eye";
-      }
-    }
-
-    function showLoginAlert(msg) {
-      const alertBox = document.getElementById("login-alert");
-      if (!alertBox) return;
-      alertBox.className = "p-3 rounded-xl text-xs font-bold bg-rose-50 border border-rose-200 text-rose-800 block";
-      alertBox.innerText = msg;
-    }
-
-    function resetLoginButton() {
-      const btn = document.getElementById("btn-login-submit");
-      if (!btn) return;
-      btn.disabled = false;
-      btn.innerHTML = '<i class="fa-solid fa-right-to-bracket"></i> <span>Masuk Ke Sistem</span>';
-    }
-
-    function handleLoginSubmit(e) {
-      e.preventDefault();
-      const btn = document.getElementById("btn-login-submit");
-      const alertBox = document.getElementById("login-alert");
-
-      const username = document.getElementById("login-username").value.trim();
-      const password = document.getElementById("login-password").value.trim();
-      const role = document.getElementById("login-role").value;
-
-      if (!role) {
-        showLoginAlert("Silakan pilih Peran Akses (Role) terlebih dahulu.");
-        return;
-      }
-
-      btn.disabled = true;
-      btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Memverifikasi Akun...</span>';
-      if (alertBox) alertBox.classList.add("hidden");
-
-      const loginTimeout = setTimeout(() => {
-        if (btn.disabled) {
-          resetLoginButton();
-          showLoginAlert("Koneksi lambat atau waktu habis. Silakan klik tombol Masuk kembali.");
+        function selectHeroSlide(idx) {
+            setHeroSlide(idx);
+            startHeroAutoSlide();
         }
-      }, 12000);
 
-      // JALUR 1: Berjalan langsung di Google Apps Script Web App
-      if (typeof google !== "undefined" && google.script && google.script.run) {
-        google.script.run
-          .withSuccessHandler(res => {
-            clearTimeout(loginTimeout);
-            if (res && res.success) {
-              sessionStorage.setItem("userSession", JSON.stringify(res.user));
-              const relasiId = res.user ? (res.user.relasiId || "") : "";
+        document.addEventListener("DOMContentLoaded", () => {
+            startHeroAutoSlide();
+        });
 
-              google.script.run
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") {
+                closeLoginModal();
+                closeDaftarModal();
+            }
+        });
+
+        // ====================================================================
+        // 2. AKORDEON FAQ INTERAKTIF
+        // ====================================================================
+        function toggleFaq(idx) {
+            const body = document.getElementById("faq-body-" + idx);
+            const icon = document.getElementById("faq-icon-" + idx);
+            if (!body || !icon) return;
+
+            const isHidden = body.classList.contains("hidden");
+            if (isHidden) {
+                body.classList.remove("hidden");
+                icon.innerHTML = "&minus;";
+            } else {
+                body.classList.add("hidden");
+                icon.innerHTML = "+";
+            }
+        }
+
+        // ====================================================================
+        // 3. MODAL & LOGIKA PENDAFTARAN SANTRI BARU
+        // ====================================================================
+        function openDaftarModal(presetProgram) {
+            const modal = document.getElementById("daftar-modal");
+            const progSelect = document.getElementById("daftar-program");
+            const fb = document.getElementById("daftar-feedback");
+            if (fb) fb.classList.add("hidden");
+            if (presetProgram && progSelect) {
+                progSelect.value = presetProgram;
+            }
+            modal.classList.remove("hidden");
+        }
+
+        function closeDaftarModal() {
+            document.getElementById("daftar-modal").classList.add("hidden");
+        }
+
+        function handleDaftarSubmit(e) {
+            e.preventDefault();
+            const nama = document.getElementById("daftar-nama").value.trim();
+            const usia = document.getElementById("daftar-usia").value.trim();
+            const program = document.getElementById("daftar-program").value;
+            const ortu = document.getElementById("daftar-ortu").value.trim();
+            const wa = document.getElementById("daftar-wa").value.trim();
+
+            const pesan =
+                "Assalamu'alaikum Admin Rumah Tahfidz Al Arba,\n\n" +
+                "Saya ingin mendaftarkan calon santri baru:\n" +
+                "• Nama Calon Santri: " + nama + "\n" +
+                "• Usia / Kelas: " + usia + "\n" +
+                "• Program Pilihan: " + program + "\n" +
+                "• Nama Orang Tua/Wali: " + ortu + "\n" +
+                "• No. WhatsApp Wali: " + wa + "\n\n" +
+                "Mohon informasi jadwal asesmen & pendaftaran selanjutnya. Jazakumullahu khairan.";
+
+            const waUrl = "https://wa.me/" + WHATSAPP_SEKRETARIAT + "?text=" + encodeURIComponent(pesan);
+            const fb = document.getElementById("daftar-feedback");
+            fb.innerHTML = "Data pendaftaran untuk <strong>" + nama + "</strong> siap dikirim. Mengarahkan ke WhatsApp Sekretariat...";
+            fb.classList.remove("hidden");
+
+            window.open(waUrl, "_blank", "noopener,noreferrer");
+        }
+
+        // ====================================================================
+        // 4. MODAL LOGIN & AUTENTIKASI BERBASIS PERAN (SINKRON DENGAN Code.gs)
+        // ====================================================================
+        function openLoginModal(presetRole) {
+            const modal = document.getElementById("login-modal");
+            const roleSelect = document.getElementById("login-role");
+            const alertBox = document.getElementById("login-alert");
+
+            if (alertBox) alertBox.classList.add("hidden");
+            if (presetRole && roleSelect) {
+                roleSelect.value = (presetRole === "Admin/Pengelola") ? "Admin" : presetRole;
+            }
+            updateLoginPlaceholder();
+            modal.classList.remove("hidden");
+        }
+
+        function closeLoginModal() {
+            document.getElementById("login-modal").classList.add("hidden");
+            document.getElementById("login-alert").classList.add("hidden");
+        }
+
+        function updateLoginPlaceholder() {
+            const role = document.getElementById("login-role").value;
+            const label = document.getElementById("login-id-label");
+            const input = document.getElementById("login-username");
+
+            if (role === "Wali/Santri") {
+                label.innerText = "ID Pengguna / NIS Santri";
+                input.placeholder = "Contoh: SNT-001";
+            } else if (role === "Guru/Pengajar") {
+                label.innerText = "ID Pengajar / Username Guru";
+                input.placeholder = "Contoh: G-001";
+            } else {
+                label.innerText = "ID Pengguna Admin";
+                input.placeholder = "Masukkan ID Admin";
+            }
+        }
+
+        function showLoginAlert(message) {
+            const alertBox = document.getElementById("login-alert");
+            alertBox.className = "p-3 rounded-xl text-xs font-semibold bg-rose-50 border border-rose-200 text-rose-800 block";
+            alertBox.innerText = message;
+        }
+
+        function resetLoginButton(btn) {
+            btn.disabled = false;
+            btn.innerHTML = '<i class="fa-solid fa-right-to-bracket"></i> <span>Masuk Ke Sistem</span>';
+        }
+
+        function redirectAfterLogin(res) {
+            const userObj = res.user;
+            sessionStorage.setItem("userSession", JSON.stringify(userObj));
+
+            const targetPage = res.targetPage || (
+                userObj.role === "Admin" ? "Admin" :
+                (userObj.role === "Guru/Pengajar" ? "Guru" : "Walisantri")
+            );
+            const relasiId = userObj.relasiId || userObj.username || "";
+
+            // Jika diakses dari luar Apps Script (misal Vercel / domain eksternal)
+            if (typeof google === "undefined" || !google.script || !google.script.run) {
+                window.location.href = SCRIPT_WEBAPP_URL + "?page=" + encodeURIComponent(targetPage) + "&u=" + encodeURIComponent(relasiId);
+                return;
+            }
+
+            // Jika diakses langsung melalui Google Apps Script Web App
+            const rawTemplateUrl = "<?= webAppUrl ?>";
+            if (rawTemplateUrl && rawTemplateUrl.startsWith("http")) {
+                const targetUrl = rawTemplateUrl + "?page=" + encodeURIComponent(targetPage) + "&u=" + encodeURIComponent(relasiId);
+                try {
+                    window.top.location.href = targetUrl;
+                } catch (err) {
+                    window.location.href = targetUrl;
+                }
+                return;
+            }
+
+            // Cadangan pemanggilan getScriptUrl() dari Code.gs
+            google.script.run
                 .withSuccessHandler(baseUrl => {
-                  const cleanBase = baseUrl || window.location.href.split("?")[0];
-                  window.top.location.href = cleanBase + "?page=" + res.targetPage + "&u=" + encodeURIComponent(relasiId);
+                    const cleanBase = baseUrl || window.location.href.split("?")[0];
+                    const targetUrl = cleanBase + "?page=" + encodeURIComponent(targetPage) + "&u=" + encodeURIComponent(relasiId);
+                    try {
+                        window.top.location.href = targetUrl;
+                    } catch (err) {
+                        window.location.href = targetUrl;
+                    }
                 })
                 .withFailureHandler(() => {
-                  const fallbackBase = window.location.href.split("?")[0];
-                  window.top.location.href = fallbackBase + "?page=" + res.targetPage + "&u=" + encodeURIComponent(relasiId);
+                    const cleanBase = window.location.href.split("?")[0];
+                    window.top.location.href = cleanBase + "?page=" + encodeURIComponent(targetPage) + "&u=" + encodeURIComponent(relasiId);
                 })
                 .getScriptUrl();
-            } else {
-              resetLoginButton();
-              showLoginAlert((res && res.message) ? res.message : "ID Pengguna, Kata Sandi, atau Peran tidak sesuai!");
-            }
-          })
-          .withFailureHandler(err => {
-            clearTimeout(loginTimeout);
-            resetLoginButton();
-            showLoginAlert("Gagal terhubung ke server: " + (err.message || err));
-          })
-          .processLogin(username, password, role);
-        return;
-      }
+        }
 
-      // JALUR 2: Berjalan dari Vercel / Domain Eksternal (HTTP fetch ke doGet)
+        function handleLoginSubmit(e) {
+            e.preventDefault();
+            const btn = document.getElementById("btn-login-submit");
+            const alertBox = document.getElementById("login-alert");
+
+            const username = document.getElementById("login-username").value.trim();
+            const password = document.getElementById("login-password").value.trim();
+            const role = document.getElementById("login-role").value;
+
+            if (!role) {
+                showLoginAlert("Silakan pilih Peran Akses (Role) Anda terlebih dahulu.");
+                return;
+            }
+
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Memverifikasi...';
+            alertBox.classList.add("hidden");
+
+            const loginTimeout = setTimeout(() => {
+                if (btn.disabled) {
+                    resetLoginButton(btn);
+                    showLoginAlert("Koneksi lambat atau waktu habis. Silakan coba klik tombol lagi.");
+                }
+            }, 12000);
+
+            // Jalur 1: Akses dari domain eksternal / Vercel
+            if (typeof google === "undefined" || !google.script || !google.script.run) {
+                fetch(SCRIPT_WEBAPP_URL + "?action=login&username=" + encodeURIComponent(username) + "&password=" + encodeURIComponent(password) + "&role=" + encodeURIComponent(role))
+                    .then(response => response.json())
+                    .then(res => {
+                        clearTimeout(loginTimeout);
+                        if (res && (res.success || res.result === "success") && res.user) {
+                            redirectAfterLogin(res);
+                        } else {
+                            resetLoginButton(btn);
+                            showLoginAlert((res && res.message) ? res.message : "ID Pengguna, Kata Sandi, atau Peran Akses tidak cocok!");
+                        }
+                    })
+                    .catch(err => {
+                        clearTimeout(loginTimeout);
+                        resetLoginButton(btn);
+                        showLoginAlert("Gagal terhubung ke server database: " + (err.message || err));
+                    });
+            } else {
+              // JALUR 2: Berjalan dari Vercel / Domain Eksternal (fetch + fallback JSONP anti-CORS)
       const apiUrl =
         SCRIPT_WEBAPP_URL +
         "?action=login" +
@@ -1461,47 +1159,63 @@
         "&password=" + encodeURIComponent(password) +
         "&role=" + encodeURIComponent(role);
 
-      fetch(apiUrl, {
-        method: "GET",
-        redirect: "follow",
-        cache: "no-store"
-      })
-        .then(response => {
-          if (!response.ok) {
-            throw new Error("HTTP Status " + response.status);
-          }
-          return response.text();
-        })
-        .then(rawText => {
-          clearTimeout(loginTimeout);
-          let res;
-          try {
-            res = JSON.parse(rawText);
-          } catch (parseErr) {
-            throw new Error("Respon server bukan JSON. Pastikan akses Web App disetel ke Anyone.");
-          }
+      const selesaikanLogin = (res) => {
+        clearTimeout(loginTimeout);
+        if (res && (res.success || res.result === "success")) {
+          sessionStorage.setItem("userSession", JSON.stringify(res.user));
+          const targetPage = res.targetPage || (role === "Admin" ? "Admin" : (role === "Guru/Pengajar" ? "Guru" : "Walisantri"));
+          const relasiId = res.user ? (res.user.relasiId || "") : "";
+          window.location.href = SCRIPT_WEBAPP_URL + "?page=" + targetPage + "&u=" + encodeURIComponent(relasiId);
+        } else {
+          resetLoginButton();
+          showLoginAlert((res && res.message) ? res.message : "ID Pengguna, Kata Sandi, atau Peran tidak sesuai!");
+        }
+      };
 
-          if (res && (res.success || res.result === "success")) {
-            sessionStorage.setItem("userSession", JSON.stringify(res.user));
-            const targetPage = res.targetPage || (role === "Admin" ? "Admin" : (role === "Guru/Pengajar" ? "Guru" : "Walisantri"));
-            const relasiId = res.user ? (res.user.relasiId || "") : "";
-            window.location.href = SCRIPT_WEBAPP_URL + "?page=" + targetPage + "&u=" + encodeURIComponent(relasiId);
-          } else {
-            resetLoginButton();
-            showLoginAlert((res && res.message) ? res.message : "ID Pengguna, Kata Sandi, atau Peran tidak sesuai!");
-          }
-        })
-        .catch(err => {
+      const jalankanFallbackJsonp = () => {
+        const cbName = "__alArbaLoginCb_" + Date.now();
+        const scriptTag = document.createElement("script");
+        window[cbName] = (data) => {
+          delete window[cbName];
+          scriptTag.remove();
+          selesaikanLogin(data);
+        };
+        scriptTag.onerror = () => {
+          delete window[cbName];
+          scriptTag.remove();
           clearTimeout(loginTimeout);
           resetLoginButton();
-          showLoginAlert("Gagal terhubung ke database: " + (err.message || err));
-        });
-    }
+          showLoginAlert("Server Apps Script tidak merespons JSON. Pastikan Deploy Web App disetel ke 'Anyone' (New version) dan URL /exec sudah benar.");
+        };
+        scriptTag.src = apiUrl + "&callback=" + cbName;
+        document.body.appendChild(scriptTag);
+      };
 
-    document.addEventListener("DOMContentLoaded", () => {
-      startHeroAutoSlide();
-      initHomepageMedia();
-    });
-  </script>
+      fetch(apiUrl, { method: "GET", redirect: "follow", cache: "no-store" })
+        .then(response => {
+          if (!response.ok) throw new Error("HTTP " + response.status);
+          return response.json();
+        })
+        .then(selesaikanLogin)
+        .catch(() => {
+          // Jika fetch() diblokir CORS/redirect oleh browser, otomatis pindah ke jalur JSONP
+          jalankanFallbackJsonp();
+        });
+        }
+
+        // ====================================================================
+        // 5. FORM BERLANGGANAN INFO FOOTER
+        // ====================================================================
+        function handleSubscribeInfo(e) {
+            e.preventDefault();
+            const input = document.getElementById("subscribe-email");
+            const fb = document.getElementById("subscribe-feedback");
+            if (!input || !fb) return;
+
+            fb.innerText = "Terima kasih, email " + input.value.trim() + " telah dicatat untuk informasi kegiatan.";
+            fb.classList.remove("hidden");
+            input.value = "";
+        }
+    </script>
 </body>
 </html>
