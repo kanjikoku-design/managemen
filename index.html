@@ -1220,7 +1220,7 @@
      * Ganti nilai di bawah ini dengan URL /exec hasil Deploy -> Manage deployments
      * ========================================================================
      */
-    const SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwSr3c1A9B4PP7KxWSle_D_qL_NZdkSxm_PWOB8CG4YG53a5IpUdZlFtpDvy-cPjmArNA/exec";
+    const SCRIPT_WEBAPP_URL = "https://managemen-xi.vercel.app/exec";
     const ADMIN_WA_NUMBER = "6281220004432";
 
     // Deteksi apakah berjalan di dalam Google Apps Script secara native
@@ -1520,7 +1520,22 @@
         }
       };
 
-   
+      // JALUR 1: Berjalan langsung dari URL Google Apps Script
+      if (IS_GAS_ENV) {
+        google.script.run
+          .withSuccessHandler((res) => {
+            const currentGasUrl = window.location.href.split("?")[0];
+            onAuthSuccess(res, currentGasUrl);
+          })
+          .withFailureHandler((err) => {
+            clearTimeout(loginTimeout);
+            resetLoginButton();
+            showLoginAlert("Gagal menghubungi server Apps Script: " + (err && err.message ? err.message : err));
+          })
+          .processLogin(username, password, role);
+        return;
+      }
+
       // JALUR 2: Berjalan dari GitHub / Vercel / Domain Eksternal
       const webAppUrl = getCleanWebAppUrl();
       if (!isValidWebAppUrl(webAppUrl)) {
